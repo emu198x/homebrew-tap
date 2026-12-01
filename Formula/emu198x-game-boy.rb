@@ -1,25 +1,25 @@
 class Emu198xGameBoy < Formula
   desc "Native Game Boy verifier with interactive UI, headless script, and MCP modes"
   homepage "https://emu198x.github.io/"
-  version "0.48.5"
+  version "0.48.8"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-game-boy-aarch64-apple-darwin.tar.gz"
-      sha256 "f10a5f49d11cb5fe1b2ec731279451f7322bb410c0b22fb44c175f96f7f6ab92"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-game-boy-aarch64-apple-darwin.tar.gz"
+      sha256 "e78367d34538d9eacb7d8dee2526eee4cc0d46280d92abf7a0d90b46de95d230"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-game-boy-x86_64-apple-darwin.tar.gz"
-      sha256 "79967f331a75b1e35b46275143132cbda0337c5de54790bf78d4ef9ecde7de6d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-game-boy-x86_64-apple-darwin.tar.gz"
+      sha256 "afc42febd79cc3775bcc46edb5ffd67456506d0e42297a8b895bab9e423e5d6f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-game-boy-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "390bc8361f9c04a47ab4d874d26a5b3535248a2facd922e57699881a32c6d58c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-game-boy-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0313cd1e420887fb174573a7944e760de8a24c0e12731538519c9ea7306c75bb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-game-boy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0952edf9c519d039fd243c027688859a7310168a0ace006dce29cbd405dc943c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-game-boy-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2ba3bbde9982824ff9021412269db8366a39a3f5b2d2894928df9063459bf69c"
     end
   end
   license "GPL-2.0-or-later"
