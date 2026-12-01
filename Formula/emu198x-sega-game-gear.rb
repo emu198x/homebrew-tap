@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.48.5"
+  version "0.48.8"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "bdf1adc3d3699d441ec4559d8daa441663ea57d1c51502b90a6a4e6115a37d40"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "f049bcf3349a7b9f5f94a06df0b2b316fd1d7f3cb1a1e713219b1e86f6a58150"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "4f9741a37bee9a8fe979523b3f523f04fb8fa59ce0a4df77b8e3279fd62579d4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "35648184d82d0af8d57ccd5a25f1bffc70811f316c8516e007a5022523af1b2c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ca58c0e5d338ef2ca13f48766ecc92e710a2b49f8d69f669e94debaad6d0fee0"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "07751c4e12d26905bd0d799939527ac614dc7ca466a5ba537c28cf73894f397c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f9495eb83f2f6d373b35fffea59d8db8f1510220af7ae781f5025ee434d4e9f4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c5149292e9ad2eb00a109cd825bc252391e88b549ed912c2f0e1c1814a4be52a"
     end
   end
   license "GPL-2.0-or-later"
