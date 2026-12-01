@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.48.5"
+  version "0.48.8"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "c10db49e0038ea53df61925429dddd46def1b168fb7070937031b0b726dc422b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "2250da9f08767d5cde768b012be5aacb4063dd40d8b0964f12520f540bde01d9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "dff88e7c9968d13ba1bfd11a4b4a11dd6e00129cab11458e586c4d8e3c84e841"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "d7b09937062cb5b227b485e7d3e56b812de43ed4d373d36021f58ce4d113f1d3"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c9b1985e7408e3661cdf8bdaa359f691fb4d3337fa54cba054e7880c31418115"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "34eef74c287c856c602c0c494e41a70fa086eb23cb34393d93f765e3ffbe60c2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.5/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1e493d269e37db42a08b3e9484dba990dd2f34dc869462ee93c61f47b31417e9"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "eac02b21c0ec4f6b900736507ba1833543ef74301e23fbe6057ee2a79339a525"
     end
   end
   license "GPL-2.0-or-later"
