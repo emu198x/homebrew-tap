@@ -1,25 +1,25 @@
 class Emu198xAtari5200 < Formula
   desc "Atari 5200 SuperSystem headless runner with shell-backed script + MCP parity — 6502 + ANTIC + GTIA + POKEY"
   homepage "https://emu198x.github.io/"
-  version "0.48.8"
+  version "0.49.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-5200-aarch64-apple-darwin.tar.gz"
-      sha256 "3bac21dac998fbb6afdd934971cdf7c0e3b082d51a711a5f9d21f884388622e1"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-5200-aarch64-apple-darwin.tar.gz"
+      sha256 "472ebdcdf3d6682b14dec726355c903047daf4b1559eaed81ba57768892eee3f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-5200-x86_64-apple-darwin.tar.gz"
-      sha256 "c4d3d21eb16900c2cf7fdf063346bbbabe3b23fd70bc27a6ce3b967f9a6e1cac"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-5200-x86_64-apple-darwin.tar.gz"
+      sha256 "696e84664499e1d05d04e7355dbdee2f4189a0e5fe28825068f5cb6e3a17d5b7"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-5200-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b8a315cd08389faed9dc0bea256e691928d844b7afeb864b60bdf292fa97bb79"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-5200-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "553c125ec53690892bbeba0adaa4f9f7c13c74762576caa72146909d6c64e9aa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-5200-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6a385386256f12162e31fad1f263bc5530d1bcfa8ccb77afaef3de9419f2e022"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-5200-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4b26ba097ce8334c74ff983b2a643def76d6b7d276a127fafa3ff213aac3cbdb"
     end
   end
   license "GPL-2.0-or-later"
