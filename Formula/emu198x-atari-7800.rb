@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.49.0"
+  version "0.49.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "48c50e1fc05ac6ed178ceba80c954e10239b5bf99ccaa9d47e9774048a81f337"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "d4278a30f9a0e046e07339bb5c9f2a26244f14b7c464d3765a9883db9863a660"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "81551370160cd40227de89d9265bd80cd9898422ff03f71d4b22420b112ff49f"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "eb62a01cd30133055d61beb13b41b9d292a1eb32e10ddc319bac4a35e47afc13"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7c72ac2fc23e18f147a758e330adc473eda52fdb893c4144ae9d212e12758c3c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "24a410cca7620bc9ea4536a2e628b55426b385d56e42e027c65cf11f75bc143f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "87c04c2ba49a2317cf56ff7ef8f9e905a34d2c345ef3babf31a0fe6c3d6bdae8"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b5e22418328dcf7467d24b7d7502d1ecf042cf0e959c054b832e11407c0bbc14"
     end
   end
   license "GPL-2.0-or-later"
