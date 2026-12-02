@@ -1,25 +1,25 @@
 class Emu198xOricAtmos < Formula
   desc "Oric-1 / Atmos headless runner with shell-backed script + MCP parity — 6502 + ULA + VIA-6522 + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.48.8"
+  version "0.49.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
-      sha256 "94eadcb1e9635f14dc96ef4dae1323fbef87e92cf64d7dbe3249f48ee2b61150"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
+      sha256 "1e7d66d5cc924ba03a08ab1dd5fdb0856ff75563a00e030f43b7dccebd05e9f9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
-      sha256 "2b92ffd60509d4186c96c0633568396cf757f047f6161bfcc09e8e7891c1bea0"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
+      sha256 "34a0f46d5eb9969bda95fb72a21db9029968d4db84859cc643785e1381b6cd9f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f711eed2e4a550bca1ba0e233bca07b24b9945d336eb799d782d12e935dc4d44"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6f50713a744c0cbfe1c7ce552477bc9678bc7b9a03bd00405e2003b47a2a87cd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0a0a03b1371ad04f28bd793d8090211f2472a191c3b2e269b113bbad318fd102"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4e2a60ad40d32a95d36932b2b6638c7d3d8baea748e70d5967b624dba3f64a36"
     end
   end
   license "GPL-2.0-or-later"
