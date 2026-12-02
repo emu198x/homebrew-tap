@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.48.8"
+  version "0.49.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "2250da9f08767d5cde768b012be5aacb4063dd40d8b0964f12520f540bde01d9"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "48c50e1fc05ac6ed178ceba80c954e10239b5bf99ccaa9d47e9774048a81f337"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "d7b09937062cb5b227b485e7d3e56b812de43ed4d373d36021f58ce4d113f1d3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "81551370160cd40227de89d9265bd80cd9898422ff03f71d4b22420b112ff49f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "34eef74c287c856c602c0c494e41a70fa086eb23cb34393d93f765e3ffbe60c2"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7c72ac2fc23e18f147a758e330adc473eda52fdb893c4144ae9d212e12758c3c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "eac02b21c0ec4f6b900736507ba1833543ef74301e23fbe6057ee2a79339a525"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "87c04c2ba49a2317cf56ff7ef8f9e905a34d2c345ef3babf31a0fe6c3d6bdae8"
     end
   end
   license "GPL-2.0-or-later"
