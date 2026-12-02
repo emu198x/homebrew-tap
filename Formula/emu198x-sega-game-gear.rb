@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.49.0"
+  version "0.49.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "5f2e3b2088a41e35d975b19ad79269163158dc3354c6ca96eb19ce227433fe64"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "d40947ee44363a7a3e3c1c8d4a35d173331833f937dc0910396b9c9d756e8771"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "4d5ba7ddf6e47f603d92c516931deef0a6bf0eef896f45a928d2023b9fbc05af"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "99968131a7baea199b774bcf82a6c22b447e1b080476f814bb0a37c67846fc3e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e768c4ee14b9fca4370e79d88ad0eb7625e28167abab02365903b0c99a6e04ac"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8870f5a685195aafd439d671604a644345d0199519a4f0cfab9c4fd9c4f705da"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7a10d6ef20baec9fef5e9bedf9c8a482c250787f8b05e675dabf893de4ee7c77"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0fef866c5e698af4387384fd30d58374048a07d85c1fc91de2dcf27805b0f400"
     end
   end
   license "GPL-2.0-or-later"
