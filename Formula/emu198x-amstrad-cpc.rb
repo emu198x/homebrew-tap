@@ -1,25 +1,25 @@
 class Emu198xAmstradCpc < Formula
   desc "Amstrad CPC464 runner with shell-backed UI, script and MCP parity — Z80 + Gate Array + HD6845S + AY-3-8912"
   homepage "https://emu198x.github.io/"
-  version "0.49.0"
+  version "0.49.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-amstrad-cpc-aarch64-apple-darwin.tar.gz"
-      sha256 "08236d32222b9d770c053d87a48a6d3ae78e05793b93d010212f31eddaf6c135"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-amstrad-cpc-aarch64-apple-darwin.tar.gz"
+      sha256 "34c0ea1acaeed92d67d110ece27a724566975dc1fec0282547c92d5f0e9f5e63"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-amstrad-cpc-x86_64-apple-darwin.tar.gz"
-      sha256 "ec93767abed963310074443c96b6eaba3f1d9ab15a81bfaac6cc66e2468b1637"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-amstrad-cpc-x86_64-apple-darwin.tar.gz"
+      sha256 "633c45d044c6a8130e16de925364fae8e54fc986f245d1b5d3a9f1a823ad5b08"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-amstrad-cpc-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4a29ecd8a5ab773b160398e767373351c9626dbd62c8ea477f73f227b376ca3c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-amstrad-cpc-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "79b7119d749a836d4bf876afd948743236c8dbd226c7addd2483fc5814c08e54"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-amstrad-cpc-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "56f00f7d57ac730431b87f0d31008b6c02a47ad53358d5b29236af3629a9ea39"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-amstrad-cpc-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "940306b1a65e172c86e79c101eeb9b35f7312e2deccd8cdaa832a53a56ce84cf"
     end
   end
   license "GPL-2.0-or-later"
