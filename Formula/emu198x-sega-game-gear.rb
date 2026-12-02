@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.48.8"
+  version "0.49.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "f049bcf3349a7b9f5f94a06df0b2b316fd1d7f3cb1a1e713219b1e86f6a58150"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "5f2e3b2088a41e35d975b19ad79269163158dc3354c6ca96eb19ce227433fe64"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "35648184d82d0af8d57ccd5a25f1bffc70811f316c8516e007a5022523af1b2c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "4d5ba7ddf6e47f603d92c516931deef0a6bf0eef896f45a928d2023b9fbc05af"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "07751c4e12d26905bd0d799939527ac614dc7ca466a5ba537c28cf73894f397c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e768c4ee14b9fca4370e79d88ad0eb7625e28167abab02365903b0c99a6e04ac"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.48.8/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c5149292e9ad2eb00a109cd825bc252391e88b549ed912c2f0e1c1814a4be52a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7a10d6ef20baec9fef5e9bedf9c8a482c250787f8b05e675dabf893de4ee7c77"
     end
   end
   license "GPL-2.0-or-later"
