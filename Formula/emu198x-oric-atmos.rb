@@ -1,25 +1,25 @@
 class Emu198xOricAtmos < Formula
   desc "Oric-1 / Atmos headless runner with shell-backed script + MCP parity — 6502 + ULA + VIA-6522 + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.49.0"
+  version "0.49.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
-      sha256 "1e7d66d5cc924ba03a08ab1dd5fdb0856ff75563a00e030f43b7dccebd05e9f9"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
+      sha256 "836f2691b7fdc1c38465fad0dd6e8f0f066a1a8e8c92ff426273515a8c51235a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
-      sha256 "34a0f46d5eb9969bda95fb72a21db9029968d4db84859cc643785e1381b6cd9f"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
+      sha256 "8909b77dbb7fa757bb6138472d1a44f5f963657fdb9cc1c4e8dc101812b40973"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6f50713a744c0cbfe1c7ce552477bc9678bc7b9a03bd00405e2003b47a2a87cd"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4e33aacbc5bf577ad93de44b25eaa70ba0bfbdbc383b94eba2f0a25fd353fb3e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4e2a60ad40d32a95d36932b2b6638c7d3d8baea748e70d5967b624dba3f64a36"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2f5c093945078331438d043b06f97e5eaa46371e9c9a5c8dbf5209f2ba259364"
     end
   end
   license "GPL-2.0-or-later"
