@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.49.1"
+  version "0.50.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "d40947ee44363a7a3e3c1c8d4a35d173331833f937dc0910396b9c9d756e8771"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "1b847af7abdc1436fe417a57da46931f4177e87f9fd84a8f84b828348ed4f32e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "99968131a7baea199b774bcf82a6c22b447e1b080476f814bb0a37c67846fc3e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "3c9a45f97892356ffd0e70bfe01deb2b09232860b61cb57074d0a8a52a2f91aa"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8870f5a685195aafd439d671604a644345d0199519a4f0cfab9c4fd9c4f705da"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "639dabb72e74cf6e261d3651d34c0a405250f05b15a298adeae189e541126119"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0fef866c5e698af4387384fd30d58374048a07d85c1fc91de2dcf27805b0f400"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e83c7aef17c1428b00418b4534ac41af3713bd524f1a303827fbdcb2a5bb798a"
     end
   end
   license "GPL-2.0-or-later"
