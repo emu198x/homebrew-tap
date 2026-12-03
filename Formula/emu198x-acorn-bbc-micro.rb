@@ -1,25 +1,25 @@
 class Emu198xAcornBbcMicro < Formula
   desc "BBC Micro Model B headless runner with shell-backed script + MCP parity — 6502 + 6845 + Video ULA + 2x VIA + SN76489"
   homepage "https://emu198x.github.io/"
-  version "0.49.1"
+  version "0.50.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-acorn-bbc-micro-aarch64-apple-darwin.tar.gz"
-      sha256 "04493999f8d36488a2b59c050d1d028ac55082d777f87c6b92b1f3f8667f9a1f"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-acorn-bbc-micro-aarch64-apple-darwin.tar.gz"
+      sha256 "c7f5eb8645a1e66f86b9aeb28d03b44edb538e22ad974468a0cea691716b6c6e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-acorn-bbc-micro-x86_64-apple-darwin.tar.gz"
-      sha256 "bb6232d089f504a133d7d57bb226d2a1cc832e7f0a4e6422b64d76b54e03c186"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-acorn-bbc-micro-x86_64-apple-darwin.tar.gz"
+      sha256 "2e989528ab80511b7cd001522d037b1553c1d524c76b4d6623d74544d4a1fdd1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-acorn-bbc-micro-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cc2ad1b20c6a8d51b65bcc7e78cb6791e874950b9a39908cda96d028e5facb9a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-acorn-bbc-micro-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9cac1c73d5481511cf33ff12dc0d52914986b57fb0a7c34d3d84c05032d0897c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-acorn-bbc-micro-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "861aae8e356d47b354c723edcb119ddf86faab3df24f4d2cf8d9be7531638ecb"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-acorn-bbc-micro-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "78956b0a68173c5671cf065c9dd0bb6015e524ff636ec672497bc34f2cfcdb10"
     end
   end
   license "GPL-2.0-or-later"
