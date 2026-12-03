@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.49.1"
+  version "0.50.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "d4278a30f9a0e046e07339bb5c9f2a26244f14b7c464d3765a9883db9863a660"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "c84bb7e8e241849f652f9196071649589b40abec379f99d0d30f18682c65bb55"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "eb62a01cd30133055d61beb13b41b9d292a1eb32e10ddc319bac4a35e47afc13"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "50928dc9f030216189b32615de0dd0dc54005a317c830bd74360ca88c7f67340"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "24a410cca7620bc9ea4536a2e628b55426b385d56e42e027c65cf11f75bc143f"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "21101da210d83305bd8408297aeaa78497a14df88ae3b3a365df7a20b6246893"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b5e22418328dcf7467d24b7d7502d1ecf042cf0e959c054b832e11407c0bbc14"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f3bf3594d098b8f68106ea9ee79c3b1fe016ca59a86c90a965388e86e8ca77dc"
     end
   end
   license "GPL-2.0-or-later"
