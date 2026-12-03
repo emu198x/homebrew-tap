@@ -1,25 +1,25 @@
 class Emu198xSnkNeoGeo < Formula
   desc "SNK Neo Geo AES headless runner with shell-backed script + MCP parity — 68000 + Z80 + LSPC2 + YM2610"
   homepage "https://emu198x.github.io/"
-  version "0.49.1"
+  version "0.50.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-snk-neo-geo-aarch64-apple-darwin.tar.gz"
-      sha256 "fc25475fcd8e32412d55d03da6e62a6aa19023ee0b40d976a2d23620c7184560"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-snk-neo-geo-aarch64-apple-darwin.tar.gz"
+      sha256 "6db896c65d2e3f7e04aa0fa2ee0b8ea02d209cd3cd6142dfb0744840ef39ffa3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-snk-neo-geo-x86_64-apple-darwin.tar.gz"
-      sha256 "67c08192291916b7e5faf72d09c1f1cc287b5ed23c773e0e7449f1551a292f03"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-snk-neo-geo-x86_64-apple-darwin.tar.gz"
+      sha256 "094a1671556f74dd5986ccef018f6829e6c5ee81f3774ea67d5fdc353ed0b120"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-snk-neo-geo-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "337e85cfd7308c8633bf8e91a800180b80cf5bf0694f736f76e0c3ab2987afba"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-snk-neo-geo-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "00397252efade087308ce63fd6ea7489ca3c8ae8fd0e0c13b0d69513544ef808"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.49.1/emu198x-snk-neo-geo-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "12d5e8a81c06aac778b3f77a2853f34258e8df2af444795eef414300e4207999"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-snk-neo-geo-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b3e19fac2632a2d2a477bf0257331b1b18e4c8ee7d163256b47397fa3af10d60"
     end
   end
   license "GPL-2.0-or-later"
