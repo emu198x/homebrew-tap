@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.51.0"
+  version "0.51.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "61b73e2533fbf87cace5e230effe2b8d5cb89373324f5af7d4f23a668236072c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "7abcd74ff94a03b2684f590576d6e7439bfcdbd72f18dca538050713235f6ea7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "f52134c6630a25a87e11872954daaf3cd29a8b123fb357f0dc2a90922a3da0dc"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "4615b2393e2c051dbc1958795f408c669c2e8f85882f2dbe77f5d874b5a7e25e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1e8b52dff605a9faede7694fdebe95c8285552721a3daaac28b5325948a7160e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bfa7dbed0fe8b9bbe20734cf5c27274f49d533038297fd59e3845bbcb153451b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ecbebc9c7d87be4ed5431cf995cf13d167af7f0bdb3ef7947d0619ef608e2b59"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1ec9ee649653d6865da3b3715ea353df19f410af222632014f9b89d7dd977af2"
     end
   end
   license "GPL-2.0-or-later"
