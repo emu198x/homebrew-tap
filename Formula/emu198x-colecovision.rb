@@ -1,25 +1,25 @@
 class Emu198xColecovision < Formula
   desc "ColecoVision headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + SN76489AN"
   homepage "https://emu198x.github.io/"
-  version "0.50.1"
+  version "0.51.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-colecovision-aarch64-apple-darwin.tar.gz"
-      sha256 "7d4ca0b2db6b37e5176ee97c20f93e7d0eda38eeebdfadb461beb0c15d5ed70d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-colecovision-aarch64-apple-darwin.tar.gz"
+      sha256 "c77ddadbc4f1188665630465476c9faf45b4f7bbced393cc90b59d34e382ae09"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-colecovision-x86_64-apple-darwin.tar.gz"
-      sha256 "bf1682482f2dcd23dd2a8497d3e7719f2bb62bcac80454d7274410bb329fc52f"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-colecovision-x86_64-apple-darwin.tar.gz"
+      sha256 "0de968783009a502170c539276c990350ff3738ad97d5420d4b66b5cd3a030fe"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-colecovision-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ad0bc45417b29ae191f11a3bbf18b00145316667e1c06977e9a9215e57043126"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-colecovision-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "36e6865248bf756d76c0667696f5e991a76802f2d845120761b4bcf0354503a3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-colecovision-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "620e0ca0bf4c29ebf0ca561a65039d925dd5ddc94f9a4aaa263c1dc6373fe1f5"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-colecovision-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "de1535fa9dfc45c1cfcd5712f6ff6aafa052d39522bd406a3bf6bcf964cb6b32"
     end
   end
   license "GPL-2.0-or-later"
