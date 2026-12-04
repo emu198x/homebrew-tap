@@ -1,25 +1,25 @@
 class Emu198xSnes < Formula
   desc "Super NES / Super Famicom headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.50.1"
+  version "0.51.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-snes-aarch64-apple-darwin.tar.gz"
-      sha256 "13b6bfcf34493b9b49e7e9740917e1a050e7762d63637cc69f4b7ea11028ec95"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-snes-aarch64-apple-darwin.tar.gz"
+      sha256 "72801233a15ea28e421ced0e8e7e75a3066c3e6e554ac74dfd468424b97691fb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-snes-x86_64-apple-darwin.tar.gz"
-      sha256 "2d806efa0aafa1ccbf8713b2fadd7c7a694b4499cb0ad6c39a9ab2a7ffc63fb6"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-snes-x86_64-apple-darwin.tar.gz"
+      sha256 "baa219e5673bd303b8fb5478f8cc80ece536cd353a460f0909e60def20d16c33"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-snes-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3b1dd38ed6553a72c689bfbf00f08bccf91fb92cc13f2eec9a219a061acab27d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-snes-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8969c0bd4a1a5771fa530050ef37f0daf8ff0094970c82639abf39f6d9114173"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-snes-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1ada34cf4aeaca754e50944598c3ae2b4b0e9e541fc8587700ef3a17acf10b35"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-snes-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0e81d74b568d943fe005efa7ba34806a4718649feab7adfbb2d50b38a18243df"
     end
   end
   license "GPL-2.0-or-later"
