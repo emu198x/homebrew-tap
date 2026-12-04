@@ -1,25 +1,25 @@
 class Emu198xSegaMasterSystem < Formula
   desc "Sega Master System headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.50.0"
+  version "0.50.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-master-system-aarch64-apple-darwin.tar.gz"
-      sha256 "8fd1a32c17d0b0ff84a0b3f3299c6f55da380ff4e3937aee4c9f057621836910"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-master-system-aarch64-apple-darwin.tar.gz"
+      sha256 "0b998570d27aaf650bb1eab37e32d5b46181e523b3c52d4f4b17277d0ee95a44"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-master-system-x86_64-apple-darwin.tar.gz"
-      sha256 "ff48e4bd143b9a5e338140100ab8f2e08b26680e6726eb55e2a514843979d6f1"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-master-system-x86_64-apple-darwin.tar.gz"
+      sha256 "692c6cc3c9ea40cf8dee12f2ff394b8053bb68cbc6cf3cc17eda4beb3d1e2e4c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-master-system-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a4e38444d1837df2b0d3d8602c5ed695deb1b879024c8eb0a3ac3f3438cd8d0f"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-master-system-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "072bb8a12452992dbdbc385849617c7f4c8b5bed5c8f927ac2d21d123fb56aaa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-master-system-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "111b70ed3009029ebd087ddc2559d92c7112e3b1cef1f5ad27103a3519f5387e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-master-system-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d0b454a1be3b230c42b6f70cf5a8d21066577e1c4a597ae3c16e96fc45a77114"
     end
   end
   license "GPL-2.0-or-later"
