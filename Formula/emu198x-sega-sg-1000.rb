@@ -1,25 +1,25 @@
 class Emu198xSegaSg1000 < Formula
   desc "Sega SG-1000 emulator with native UI, script and MCP surfaces — Z80 + TMS9918A + SN76489A"
   homepage "https://emu198x.github.io/"
-  version "0.50.0"
+  version "0.50.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-sg-1000-aarch64-apple-darwin.tar.gz"
-      sha256 "2b8a71e1fd9630fbff32173b28da97209d78523f58ccf6d17c1b1136fabe19bf"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-sg-1000-aarch64-apple-darwin.tar.gz"
+      sha256 "78e4f26d2687d63803d1f2b1103482879d22fed773e100f94852d49efb347872"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-sg-1000-x86_64-apple-darwin.tar.gz"
-      sha256 "b99def56cb5999e6f2f22af6fb017d80d53e85d6fb8c47c785bb36b019b441b7"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-sg-1000-x86_64-apple-darwin.tar.gz"
+      sha256 "5463cebb06dcdeb839831f9b5a80eae6cd23ac117de83539a9c54386361d19ca"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-sg-1000-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2c0ec6e5ddc840370da3438d44e7533d86805dc29c85216e99c849a5849a3410"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-sg-1000-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "dcd0989b6e1917f233a873cdebac048c987d553f16b33ad8119cfa7370845c69"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-sg-1000-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7e47b3feac9ad8b5927eb02c9d26080590af414a02c98e27a0451cf404b0aef1"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-sg-1000-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "85748442fdbdf09fe508fb592cdf088b3b95a949db52a952af11af24ca9df160"
     end
   end
   license "GPL-2.0-or-later"
