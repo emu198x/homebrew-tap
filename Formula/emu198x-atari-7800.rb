@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.50.1"
+  version "0.51.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "9dc23e1acbb1645ca72c42d113b66db3e55b5bb054bb83845360ed2caecfedb4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "825a5611231ae344b9ec15adb3cb17847bc593ace40274add1bd47c9e1d54387"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "b76c21878e3314209eff7903b0ee1b13885464ccf93b24137dc8aa89517ec592"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "fbfb5eb8be0e91af1665e31d734c0f4dc63d7e0b7d19ee551979588146475c44"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8e44b315a8503bd5aff547a351efa286d365db3174623103699bae283ec76e07"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8b261ce61f16f2305c636fb9021afe200f2bda0f78b92acd8a441040bdec6a13"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d75b56f6ab8a93fcf91434d0fe3692c61f27c2a734e01b87522b18c7356a74d5"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b58d4e749b6a71690e1a058223b25912551721b1327892ee6282c4c6875cd669"
     end
   end
   license "GPL-2.0-or-later"
