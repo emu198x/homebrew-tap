@@ -1,25 +1,25 @@
 class Emu198xOricAtmos < Formula
   desc "Oric-1 / Atmos headless runner with shell-backed script + MCP parity — 6502 + ULA + VIA-6522 + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.51.0"
+  version "0.51.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
-      sha256 "72d9d2ecf5e1ded946e0fd157fb836288c05169ef8334cd7b56de1d35fa3b3a1"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
+      sha256 "c14227d6b457ef6b9d27fd3d161a85a6a407e40986ef225a2b1f9ef0832eaeaa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
-      sha256 "8b091fb79ca2607264f95adc6f12527c54ca1e51c0ddd083a8ad7ffb788b45b8"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
+      sha256 "96283f9af05cfe2f20007cf2469082c4c6fa3cdf42daa98c5c7f72f0d4979aaa"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3f826a635b753b53022914e3390f829fc35f898789b1e7c02b042a5baa890020"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ab3648ea4e1cd1dda2371ca1711621db5c4365543c28a84c2781010595002fb2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6c9a3835483f0c9ff6899cae4a81a2cec958de029b80985440c65a616015810f"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9ff9d547d815e238d7d4862e952712f9b17e1cba012292c026f0095c50ac024d"
     end
   end
   license "GPL-2.0-or-later"
