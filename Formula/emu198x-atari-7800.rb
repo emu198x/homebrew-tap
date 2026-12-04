@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.50.0"
+  version "0.50.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "c84bb7e8e241849f652f9196071649589b40abec379f99d0d30f18682c65bb55"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "9dc23e1acbb1645ca72c42d113b66db3e55b5bb054bb83845360ed2caecfedb4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "50928dc9f030216189b32615de0dd0dc54005a317c830bd74360ca88c7f67340"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "b76c21878e3314209eff7903b0ee1b13885464ccf93b24137dc8aa89517ec592"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "21101da210d83305bd8408297aeaa78497a14df88ae3b3a365df7a20b6246893"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8e44b315a8503bd5aff547a351efa286d365db3174623103699bae283ec76e07"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f3bf3594d098b8f68106ea9ee79c3b1fe016ca59a86c90a965388e86e8ca77dc"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d75b56f6ab8a93fcf91434d0fe3692c61f27c2a734e01b87522b18c7356a74d5"
     end
   end
   license "GPL-2.0-or-later"
