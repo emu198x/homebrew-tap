@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.50.0"
+  version "0.50.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "1b847af7abdc1436fe417a57da46931f4177e87f9fd84a8f84b828348ed4f32e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "1efd4b9efeadd72ac89b9b02b2da8be40212124f5df0e6c13691b61a076e9aef"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "3c9a45f97892356ffd0e70bfe01deb2b09232860b61cb57074d0a8a52a2f91aa"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "1d53e386d9dbac2f71417fb289b0193b37b6e6448f0f39c50adc03e89fa1b49e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "639dabb72e74cf6e261d3651d34c0a405250f05b15a298adeae189e541126119"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7db9c0a8770587cbe2475965613bf06ed21e51b41a5db93f2cc88d05cc1325b3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.50.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e83c7aef17c1428b00418b4534ac41af3713bd524f1a303827fbdcb2a5bb798a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.50.1/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fe94717dbc7d1da342cb17d14205a9d4792dd0d027df7f2a682c9b30d9ab6210"
     end
   end
   license "GPL-2.0-or-later"
