@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.53.2"
+  version "0.53.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "f3fc7e269bf02552fbdbf582466a2e06d64577b50a92787002b3daa18dcc8040"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.3/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "27ba4fe371dfcbbafff104b19b879fb1f749612a698a0ec8b34f2d7f71cfff18"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "dd2da89c8a731ff16339e4b5a8b6870a88b1219f375eefeaf443312fb835c9b5"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.3/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "8a1df4123958f8d72274bea6d0bdee1bae8721f61d8edd419e9c1a9b606ae033"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b10d724cc1d9259e5c7b26367c82bac4f2e7d96fcf39538631310dba160288c8"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.3/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "dff10aee12db0b880f1b585013accef1cc831ba45b1249ef3a74ccce1c8fb3ae"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bc3df4632f2a2830c026fdddb416398e62ab17462de44a7c9ec97093d9397fc2"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.3/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c71c758ffdefa7691886d8f25a7fb0e0a61feff3846bee072cc4c7ac8c8215cc"
     end
   end
   license "GPL-2.0-or-later"
