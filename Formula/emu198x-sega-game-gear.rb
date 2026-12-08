@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.51.1"
+  version "0.53.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "7abcd74ff94a03b2684f590576d6e7439bfcdbd72f18dca538050713235f6ea7"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "82dbd1d4e3adad8b6077cac8a96e711d6ea9b579a18608e44e58ecac6fd92a2e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "4615b2393e2c051dbc1958795f408c669c2e8f85882f2dbe77f5d874b5a7e25e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "92636f3908c6659d6a306e3430aba9e2a6c5e20d138c7f9fa663bd369c22e625"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bfa7dbed0fe8b9bbe20734cf5c27274f49d533038297fd59e3845bbcb153451b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "075cb44ab70ec0ffaa347cced16842eaae93122432b78b165e2895f8d604cb5c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1ec9ee649653d6865da3b3715ea353df19f410af222632014f9b89d7dd977af2"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "77a73372a7caf9ca19e307fd0e8144dbe7968a20ddacb3d6a85b116209593e9b"
     end
   end
   license "GPL-2.0-or-later"
