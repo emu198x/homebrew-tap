@@ -1,25 +1,25 @@
 class Emu198xNes < Formula
   desc "Native NES verifier with interactive UI, headless script, and MCP modes"
   homepage "https://emu198x.github.io/"
-  version "0.51.1"
+  version "0.53.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-nes-aarch64-apple-darwin.tar.gz"
-      sha256 "b698e6fac16e7e365dabd8af70b48238ece62deedf9bce081efd69b26b157f84"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-nes-aarch64-apple-darwin.tar.gz"
+      sha256 "56f9b2abcded198d9f9d558d81ea5afd3fde243a43ab56ef86bd6a5dee705906"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-nes-x86_64-apple-darwin.tar.gz"
-      sha256 "d23868716aa47049b37b7d0a3ca78bbd92d4a7d31c6bb348ec26daa34b5bff25"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-nes-x86_64-apple-darwin.tar.gz"
+      sha256 "62550ed6eb20669df6c16d1e48ebcc58d3fb9dea2bf25e776fb6ca9f793e42cf"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-nes-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "518763d30e0c144a6929905115012688e2f05a6203e0281e16e26ebb6307df4a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-nes-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "530ce46d58fe193ecd551c0d60680a1cf74d48b4381c79c4bf3c5a2981d8cc29"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-nes-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "80954db615ff2bf84783985450bb83da74ef73aba5dfb45b91dc37001600fd3c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-nes-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "114ba00041e3462f94005df27bf497c5e58920c3651cb05a96920a1d4491a0c8"
     end
   end
   license "GPL-2.0-or-later"
