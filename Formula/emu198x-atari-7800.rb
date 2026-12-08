@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.51.1"
+  version "0.53.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "a7c5664409497b728a8db4cb21ae23e1009d5ddc2a7c0fee48e5bb096e861d99"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "f3fc7e269bf02552fbdbf582466a2e06d64577b50a92787002b3daa18dcc8040"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "d3f13058b9635532a12c1939afce7bc2c1df7658831095e07f699b0f5bf42fb4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "dd2da89c8a731ff16339e4b5a8b6870a88b1219f375eefeaf443312fb835c9b5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6cb5248b698e33c7f5850b0538d515753aa59e489803d67582e857de28316994"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b10d724cc1d9259e5c7b26367c82bac4f2e7d96fcf39538631310dba160288c8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.51.1/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "740999d2ee15ece27ee1893a3625238e47e79ebc0c1907943a0343be5d9647b8"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.53.2/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bc3df4632f2a2830c026fdddb416398e62ab17462de44a7c9ec97093d9397fc2"
     end
   end
   license "GPL-2.0-or-later"
