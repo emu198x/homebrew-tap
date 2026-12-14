@@ -1,25 +1,25 @@
 class Emu198xDragon < Formula
   desc "Native Dragon 32/64 verifier with interactive UI, headless harness, and MCP modes"
   homepage "https://emu198x.github.io/"
-  version "0.53.3"
+  version "0.54.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.53.3/emu198x-dragon-aarch64-apple-darwin.tar.gz"
-      sha256 "8dac59e658d46d9570dd9cd292f6ea07ca3a6ca48d822ad74a7405663c0d1953"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-dragon-aarch64-apple-darwin.tar.gz"
+      sha256 "d73e8e2aa1563fc6c67c30cb31a4d8269f2ca1ec8ef9ac3c99a4585bf3cbc56e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.53.3/emu198x-dragon-x86_64-apple-darwin.tar.gz"
-      sha256 "1dac6ca641915960dd04298da1af68d0abdd9c4d02af1ba12cb4b48279ef46b9"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-dragon-x86_64-apple-darwin.tar.gz"
+      sha256 "b9974fa3542b79cfa433ea7191290a019c234543e503a793034ba6283ad51f48"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.53.3/emu198x-dragon-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6f99297e292f327046c89dd8125c431a6b89ca689b06f5b8f95edc66ab76066e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-dragon-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d8cf51590228b577485f9864fbc7d5f72e1b373007c970d826887ccf7b8b388f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.53.3/emu198x-dragon-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8d6752dabb0d0f1e1388775be566fee05c719f76b147b85afb802841a6a7a936"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-dragon-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "36d26e1819ee74fc82c8fc6db3686747b73060dca951b0e63063b5d23f21871f"
     end
   end
   license "GPL-2.0-or-later"
