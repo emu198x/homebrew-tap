@@ -1,25 +1,25 @@
 class Emu198xAtari2600 < Formula
   desc "Atari 2600 (VCS) headless runner with shell-backed script + MCP parity — 6507 + TIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.54.0"
+  version "0.55.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-atari-2600-aarch64-apple-darwin.tar.gz"
-      sha256 "6ea853f3630b12f8f3fa5a09b0c228b859db635b8a4119a9a21abf0b7bac49b3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-atari-2600-aarch64-apple-darwin.tar.gz"
+      sha256 "e34e08c7e849da605c55e1117a0c8f1acb3a7765ebe059b31a39ffa25f53598d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-atari-2600-x86_64-apple-darwin.tar.gz"
-      sha256 "5eb9716fb02bc3d37f8d8c8037ef01eeb4975a4ee07e8a84c7cfd358e66f9208"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-atari-2600-x86_64-apple-darwin.tar.gz"
+      sha256 "cea964c85ed735c9e30c6bec3c5eee520aba6e63c3bf34522de718f25d40da7e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-atari-2600-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5db04e6ca72b079ac0d5ccacacdbf059abb76650e01263f71b6b5b9de6b5eac5"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-atari-2600-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e9055e7e79bd7868772caea9c64b01e04ba0c92b6179ca1e331039ea5ba37f4e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-atari-2600-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0ef18e2a159e837b6e2918611c84d821a130ca1625fb694184bcefa87bd5b6fe"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-atari-2600-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f85ae8fc740890fb9a2f3e8250486b2eda3a8f1428198d98a130ae1e96c1edfb"
     end
   end
   license "GPL-2.0-or-later"
