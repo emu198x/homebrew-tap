@@ -1,25 +1,25 @@
 class Emu198xAmiga < Formula
   desc "Native Amiga verifier with interactive UI, headless script, and MCP debugging modes"
   homepage "https://emu198x.github.io/"
-  version "0.54.0"
+  version "0.55.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-amiga-aarch64-apple-darwin.tar.gz"
-      sha256 "785f786bc954812b3f48209780ae3508ea8b0573bf5f97ce82f4b92cd18d6adf"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-amiga-aarch64-apple-darwin.tar.gz"
+      sha256 "1f2c03671c60e9fff8db8c5929d941cbbfe93ccb997e8434b4547a1ed8ac4adc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-amiga-x86_64-apple-darwin.tar.gz"
-      sha256 "7a16c0f3c586e19cda43851542d28e6574a768e8c47dbc82937ca8c876047c79"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-amiga-x86_64-apple-darwin.tar.gz"
+      sha256 "6eb826bdc3345fec2e343ce2289fabecafd8d0a346ddbe1379aa4777a875df9b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-amiga-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "04adc004f86ff95ce09310f230a80d308ea1cbbfac558d483bd8d67b709e801d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-amiga-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "115dab7c5a279da7538df9228653e056713b0226cbf98b98fcbc36a7c7c14f0c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.54.0/emu198x-amiga-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "eba9045484b0d2df42f1942fa94fbf3729025c4950d5ee4a44c6cbdca953e341"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-amiga-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "67ea3682d430e044001c3dd7de9248fa1990b2c2902ee1d0db53203442d39410"
     end
   end
   license "GPL-2.0-or-later"
