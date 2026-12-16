@@ -1,25 +1,25 @@
 class Emu198xC64 < Formula
   desc "Native Commodore 64 verifier with interactive UI, headless script, and MCP modes"
   homepage "https://emu198x.github.io/"
-  version "0.60.0"
+  version "0.61.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-c64-aarch64-apple-darwin.tar.gz"
-      sha256 "67730991524095ea2937ec176cb0e47b248da81e97ae5fb45f16fe79972a2be2"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-c64-aarch64-apple-darwin.tar.gz"
+      sha256 "35e15109b9574e5c0e92e6388ff8fd167870b2947d70f4739d56b97d9893683f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-c64-x86_64-apple-darwin.tar.gz"
-      sha256 "ecdc9b0bea977e6136c612a1c040c1b16c43097d4f34c72988f0261d6178048c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-c64-x86_64-apple-darwin.tar.gz"
+      sha256 "8e4c2e89f59200864f1de818dbc9bab0e9d6f5c3b82ace4ec44c2c605a2cf2d2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-c64-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "354ee7ccb5564702ab887516e50a717187f624b7ed389d502cb3af493441decb"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-c64-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9105765d749ee08bb617d98432b29d96eb86158a93a46672f06e3a2a97946d5f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-c64-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3cd8aa3cb00e17e5239dde6f780f4334f717f7143a7c1812ce50b3f2d2147062"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-c64-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a0c99ccc51f525ebdd22fa46673afe397829a15922e9af27800709ec946ddec1"
     end
   end
   license "GPL-2.0-or-later"
