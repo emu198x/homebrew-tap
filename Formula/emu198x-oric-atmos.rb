@@ -1,25 +1,25 @@
 class Emu198xOricAtmos < Formula
   desc "Oric-1 / Atmos headless runner with shell-backed script + MCP parity — 6502 + ULA + VIA-6522 + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.55.0"
+  version "0.56.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
-      sha256 "36b06e5d246f35491506e11c70313b6dcfe2d2317c01322afac516582d3ac93a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
+      sha256 "f5870bc9ad26ba0b06f45d358ad3ee143400b9527293271c2fdc934413a102e5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
-      sha256 "c47fd8750201c1ec46d9b0fcfe567a8a7c9624fa752d6bafd37e1e06c02093d8"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
+      sha256 "edce7212a0ef4ddfabb87d66967c112c8224863a4cb156e644bbea9c969e22bf"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b854e0c43c32a82d6226199ab3fc9e3ae5385ccfebe574b4195997da2a43228a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "716dc599db6b2cbf08c47136f1149870f42ac84083d16480eda20aca1e473f3a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "61767637312ab66c0c91bd767c4925f54fcd00510fb980e95bb4a353e1273a1b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "122c62def6e67c7b1068dd17cf7f0ee28365aa7caaebf4e96c3570bda0294b26"
     end
   end
   license "GPL-2.0-or-later"
