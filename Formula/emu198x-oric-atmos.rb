@@ -1,25 +1,25 @@
 class Emu198xOricAtmos < Formula
   desc "Oric-1 / Atmos headless runner with shell-backed script + MCP parity — 6502 + ULA + VIA-6522 + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.56.0"
+  version "0.57.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
-      sha256 "f5870bc9ad26ba0b06f45d358ad3ee143400b9527293271c2fdc934413a102e5"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
+      sha256 "19556023846a3a544e2a101265c0be81689366e600d1966e654692245b19fc42"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
-      sha256 "edce7212a0ef4ddfabb87d66967c112c8224863a4cb156e644bbea9c969e22bf"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
+      sha256 "b4525e1eb421299f9b680284437d0e015f36c2651e38ff6a923a6d13db54dc78"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "716dc599db6b2cbf08c47136f1149870f42ac84083d16480eda20aca1e473f3a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4849b21698a3522c80154d0ab261955861cd6d8abfc4308d6edf254de80a7f19"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "122c62def6e67c7b1068dd17cf7f0ee28365aa7caaebf4e96c3570bda0294b26"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dd160e96259ed6655a45ee87df242524c1cc06392682e9af23ba815c9dfaefff"
     end
   end
   license "GPL-2.0-or-later"
