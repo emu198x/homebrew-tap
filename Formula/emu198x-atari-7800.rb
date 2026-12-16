@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.58.0"
+  version "0.59.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "96a33e8e575c68635664544152fd28e446fd859dd28aaf14ae62da5c99791c74"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "82c5844a75328266788aaa2fbc82d44d02985b6bca643ea4f5b91c438fbd7846"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "1ac40d95b19e5cb99979580b65023b3bfd77e9ea014abe40ea8bb1104a473a09"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "9e0797b85bfb85a1fc959dbda76f87b34134f2a49f5d69302894d0f76d8a8034"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f6a21ba1bb255312d7480c7b5964f2124f975196a0e29594aeac84219ea11bb7"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bd22be96f84ea46bde20a189e94eecb6c0df53e8470be97d9eae3d575c773ea4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ca70c4281609ff1087813239b0745595b0f6ff05b77d6368e64d8e0de25d27c0"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "93a1f84a963e7c5f00576ffef63406490b8e3de70c3bfbccd6ff9897197c3b85"
     end
   end
   license "GPL-2.0-or-later"
