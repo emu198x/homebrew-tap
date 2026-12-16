@@ -1,25 +1,25 @@
 class Emu198xMattelAquarius < Formula
   desc "Mattel Aquarius headless runner with shell-backed script + MCP parity — Z80 + memory-mapped char display"
   homepage "https://emu198x.github.io/"
-  version "0.59.0"
+  version "0.60.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-mattel-aquarius-aarch64-apple-darwin.tar.gz"
-      sha256 "49036afcd1081abd73513064961fc1094e46ff56907312affd981d4ccd9415d5"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-mattel-aquarius-aarch64-apple-darwin.tar.gz"
+      sha256 "d12a37ce19cb2bb810c551cc9612d48650f6a011a5e8404f3db47cceed5d90b7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-mattel-aquarius-x86_64-apple-darwin.tar.gz"
-      sha256 "4b77082b35a5b08925c0c606827d8a5e1199416a4056ef9de4a437930d1974d3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-mattel-aquarius-x86_64-apple-darwin.tar.gz"
+      sha256 "b32539a7e02ac69e9ee9aadec4908d29e0047e52f81613434b71731c15e7705b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-mattel-aquarius-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "22fd7e1530f1f9ae5150b4046dfdbc714286dae6d9ec300e586c7ce02db52c62"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-mattel-aquarius-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "dac18a4126bad9bf8d9b7cc9e59f2f7e55c4789e468a3386c0f159a711c1a291"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-mattel-aquarius-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a3a85229c1b0dc2702e6349942494aa5e3621b030aa30419d1aa0679f26bb5b8"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-mattel-aquarius-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "54606e581d85f7f02d4c90679b0ac7dba8e0c177fa1fa3d07353dc4c5f9c0621"
     end
   end
   license "GPL-2.0-or-later"
