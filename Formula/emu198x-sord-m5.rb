@@ -1,25 +1,25 @@
 class Emu198xSordM5 < Formula
   desc "Sord M5 headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + SN76489A"
   homepage "https://emu198x.github.io/"
-  version "0.58.0"
+  version "0.59.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-sord-m5-aarch64-apple-darwin.tar.gz"
-      sha256 "9541055ac7fc7eaaf9184ecc7dc810cce7f22f911c07b1db830347cee64a5f03"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sord-m5-aarch64-apple-darwin.tar.gz"
+      sha256 "01a981289341d415630ad5995c0b6a32143395c19d0719f6b13b79f68460bd43"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-sord-m5-x86_64-apple-darwin.tar.gz"
-      sha256 "a1e62de7e9d6e293e6b72e6085f578459553244a52c9e0936b5c516cb0c0e216"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sord-m5-x86_64-apple-darwin.tar.gz"
+      sha256 "0a022f12327a959527b6d64bdc2c7e657a3145584a31698cbc1d87739449de75"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-sord-m5-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7759f0cacb6983252daf301abcaa13a2eb15ed1507122036c7b3f01a2b5fd9ee"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sord-m5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a3525b9b8c2853a684033082ec52312534c7f6988d1a4a0ac798323a9945656e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-sord-m5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9c06802809a52504f70b21cee161694a25c051a19425fdc37eb50fdfcd4d0f87"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sord-m5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "21128f845a9c76ed8b779586139a81f6fd56fce4b93c8bfa93196ea8ba1801b1"
     end
   end
   license "GPL-2.0-or-later"
