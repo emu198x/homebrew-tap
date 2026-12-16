@@ -1,25 +1,25 @@
 class Emu198xAtariSt < Formula
   desc "Atari ST headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.60.0"
+  version "0.61.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-atari-st-aarch64-apple-darwin.tar.gz"
-      sha256 "593b89ad0112ad73d55db3c5a5139f40fb57b6653117a3640958e2ff3df88db1"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-atari-st-aarch64-apple-darwin.tar.gz"
+      sha256 "15f623bb97e808569a22519e01e84e65f8bd81967737bf2f3c4b072cbe20eea6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-atari-st-x86_64-apple-darwin.tar.gz"
-      sha256 "9a9c606f48d85c279c70ba563fd418e15ce303dc00d54a581d2795339a1a7508"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-atari-st-x86_64-apple-darwin.tar.gz"
+      sha256 "8f53815e3ca761d3826b4f61f978fbb7cfb1ce4894b9d622eadbbcd4c9b6221e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-atari-st-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f58cb811d05c9ed8368f95f8e175285f631e0711f785ba34892acc2da5a35e9d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-atari-st-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c173d0fbc9573beb0728e8c0d0de5adf2a9a9dfcf07f613c04c805e1430b001f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-atari-st-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6e79f307f5889e774ca9ea7e2f0e1bbe88fe9ebf691b043aab5a2829e12f1859"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-atari-st-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b80eb020f1cb48c736cf1cec1140697153f013ebd103d656f8216849c57a384c"
     end
   end
   license "GPL-2.0-or-later"
