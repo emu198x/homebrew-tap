@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.57.0"
+  version "0.58.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "76dbd0de4951bc75983dbd7a6739a307f3f451e3954b1eff95e41234a1d692ba"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "96a33e8e575c68635664544152fd28e446fd859dd28aaf14ae62da5c99791c74"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "c0f14ebd2477f256e811868e6c447cfa719cee52fe98de5cc1e495c95225521b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "1ac40d95b19e5cb99979580b65023b3bfd77e9ea014abe40ea8bb1104a473a09"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "35c22c32e18382fa4d4bd2ade7d7ebe7eb3acceae5c8e9cb4972f8330a38a644"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f6a21ba1bb255312d7480c7b5964f2124f975196a0e29594aeac84219ea11bb7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0f148479918c09c24f10d17f65f171f585368fcba52b49a0dc551f8ba1c5c64a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ca70c4281609ff1087813239b0745595b0f6ff05b77d6368e64d8e0de25d27c0"
     end
   end
   license "GPL-2.0-or-later"
