@@ -1,25 +1,25 @@
 class Emu198xMemotechMtx < Formula
   desc "Memotech MTX headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.56.0"
+  version "0.57.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-memotech-mtx-aarch64-apple-darwin.tar.gz"
-      sha256 "59a688de9eec36c6a89105a5563e3b6c4df49ae23b92ed62fb50045b289ceb72"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-memotech-mtx-aarch64-apple-darwin.tar.gz"
+      sha256 "8cf3868b1646282f6d5f722024ef91d554e7b369b1464319b52cc8e5a9c17fa8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-memotech-mtx-x86_64-apple-darwin.tar.gz"
-      sha256 "e1d93c9672e7b63fbb3d9fc9150eb078420a3ba534515b9895097868c6390841"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-memotech-mtx-x86_64-apple-darwin.tar.gz"
+      sha256 "57c5ec76350afc25585d33586f59f748af956a1d4f4f0c3c4ac388cb785d6896"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-memotech-mtx-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "37eca9ba2dc0e8f2118a9d99dafb63937a1de6498fe2520b324b0e429a6b9d86"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-memotech-mtx-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fbec0bf7b6b211b5b4d13a591c935e30cb225f28273c14c4905e94703ce17cf0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-memotech-mtx-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6ff760e22f532accf683dd7af0114c671ad5bbd0a26f4d6b9e49bae21bcd0741"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-memotech-mtx-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bdb71dc3c4dfbf938d94308c3de331a0583c3665d270366f017978d59654e274"
     end
   end
   license "GPL-2.0-or-later"
