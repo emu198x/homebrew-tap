@@ -1,25 +1,25 @@
 class Emu198xSegaMegaDrive < Formula
   desc "Sega Mega Drive / Genesis headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.59.0"
+  version "0.60.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sega-mega-drive-aarch64-apple-darwin.tar.gz"
-      sha256 "d694139586b31ef13c59ac3b6833adc26c604fefe76990f1bc57cfa652c54732"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-mega-drive-aarch64-apple-darwin.tar.gz"
+      sha256 "5964bfab0779a39c57541684b5f764746a1532708c51761efb7bc9eb892c502d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sega-mega-drive-x86_64-apple-darwin.tar.gz"
-      sha256 "bd995ba0e62ec917ca1816beca885c708a79ffd0f7148e346ff1a6666796473a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-mega-drive-x86_64-apple-darwin.tar.gz"
+      sha256 "18b1e1b1b6cfcd35be81355058e93bcec0afe4a318b0a6ce87ec385ac8647128"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sega-mega-drive-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bedf93aea5ef9217ce001fcb959a436d834a384f5748d269415911fa66149c01"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-mega-drive-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e15be0345891dfc8eb4e01048897a4e61f6870da1a4f514f2f822b78d4438d15"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sega-mega-drive-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8088a49f4c8120c3020acf6a5312dd21b5b24aecb1bef83182403790c2c287ad"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-mega-drive-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a5a842db6e47208b42b6ef6d4a1e81fc756fef5f6ce433fb9ffabd2547c3476b"
     end
   end
   license "GPL-2.0-or-later"
