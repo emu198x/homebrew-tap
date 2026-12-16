@@ -1,25 +1,25 @@
 class Emu198xSegaSg1000 < Formula
   desc "Sega SG-1000 emulator with native UI, script and MCP surfaces — Z80 + TMS9918A + SN76489A"
   homepage "https://emu198x.github.io/"
-  version "0.60.0"
+  version "0.61.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-sg-1000-aarch64-apple-darwin.tar.gz"
-      sha256 "62cc37ccaa4b29049dea56675181f6a2a293ace650e28602d5a341471c966e60"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-sega-sg-1000-aarch64-apple-darwin.tar.gz"
+      sha256 "93a0d5a1e3b169ee281df7b1e83f0410b96036dc17b0b77c8113a0dba67780f8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-sg-1000-x86_64-apple-darwin.tar.gz"
-      sha256 "932158aa8c3112f82eed49814b8ab61dfdd4d3ffc0775d502acbe7fa7819d1de"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-sega-sg-1000-x86_64-apple-darwin.tar.gz"
+      sha256 "b08cf648058d3e26c9cd3b77270ffdca5a9e174f26df3a6d64550a7fcce08101"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-sg-1000-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "67a36a9eeb5f068669913d6fa610082916257e84fc652d0c9287dc7cca5391c1"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-sega-sg-1000-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "91109c85d7d27c8181d58fbe4d6274845b104795d3b6ff3a60255594d4493e01"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-sg-1000-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0a920accb07bcdda95deabefc7caf7b6149e98c8c101bd2beac403f0fd6e90c3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-sega-sg-1000-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1fc6d3f36b5fab1cc27aa955414d7a69d2a499b33d69318f7632562abaf952a0"
     end
   end
   license "GPL-2.0-or-later"
