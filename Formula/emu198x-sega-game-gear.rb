@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.59.0"
+  version "0.60.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "402103d2326d1ce7b3fec65ff8d2c244689fa22099424c0f8a4ad0759f5adea4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "96efbaa3b271ccf3130ea447286c9e8a303f04c6c82feec04739433a51603fcd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "6b5d09e3a65f392e09c82f7cc9641584cbf44bdd88451a685f9333778269de2f"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "83be89dd45b4b8c31716871bc101b633064bfcd7563fdff7d1352d90592f350c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2282c0605627b502829b22030097b750b76fe35de38c9c2906b6fe5ca2b41c20"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "59667234b60db4f2fe178997db81a8713868c92125ac2b802e975775144cecb2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9424671b9d001b1b0fe97506f20ae30555eebfac00a703206292072eaa2f5c4b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "875b8e4414b48eb4cc4aafa852dcd2708b49b6f9a7da0931419a5b1f8a963787"
     end
   end
   license "GPL-2.0-or-later"
