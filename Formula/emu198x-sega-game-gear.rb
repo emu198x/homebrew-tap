@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.60.0"
+  version "0.61.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "96efbaa3b271ccf3130ea447286c9e8a303f04c6c82feec04739433a51603fcd"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "77d5d9bb3cb20f95862cf845a1c68f01722e816d389c27e4b4e2f6ae3dcfc09b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "83be89dd45b4b8c31716871bc101b633064bfcd7563fdff7d1352d90592f350c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "8aa146e4fa317f9e14caa92e27960f39a782aafdf63cace2ac0b14a957da00ed"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "59667234b60db4f2fe178997db81a8713868c92125ac2b802e975775144cecb2"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d921dd7b5fbcea5dda12bff7c4af435e3f3c5c52435630f9ed5ed9e8e81996a7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "875b8e4414b48eb4cc4aafa852dcd2708b49b6f9a7da0931419a5b1f8a963787"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6504791fdaf1edb63b916efb1896a68fdfe0b68eaea6c0d2eb91f6f14cbbeb57"
     end
   end
   license "GPL-2.0-or-later"
