@@ -1,25 +1,25 @@
 class Emu198xAtari5200 < Formula
   desc "Atari 5200 SuperSystem headless runner with shell-backed script + MCP parity — 6502 + ANTIC + GTIA + POKEY"
   homepage "https://emu198x.github.io/"
-  version "0.59.0"
+  version "0.60.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-atari-5200-aarch64-apple-darwin.tar.gz"
-      sha256 "9d2f49c3362c611a82799be05c186448a993e32ff5bb4164ed88ed8fb3e76481"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-atari-5200-aarch64-apple-darwin.tar.gz"
+      sha256 "07eb8dcd7d981b11454625209e54ccd57b8b6c5412784eeb8896d35a92967080"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-atari-5200-x86_64-apple-darwin.tar.gz"
-      sha256 "cbc3c49e2f780aa2251740bda6b3f80f581032100a694054079a0681aaadf738"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-atari-5200-x86_64-apple-darwin.tar.gz"
+      sha256 "e7dbbc07bf5f55434155b3a9f995833a85e82f649929685840ad710e1854b2c9"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-atari-5200-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d17b88b7eba3afc49008fe5d8644f7cd068b5038ce86ed6cfb4e5214bbb78550"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-atari-5200-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "650b21cb42a9ea1566ccab7fe576700a95d5c0febdabeabc8bcfffedae54b1d0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-atari-5200-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9a93759529171fedb41e36f7a1265ec3dadf0572d32841cb89c36b7ad035874c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-atari-5200-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c1e179bdc0cefd76d9cfcd9192caeb0ae2b580a930ae8636df9fc93041c8f66a"
     end
   end
   license "GPL-2.0-or-later"
