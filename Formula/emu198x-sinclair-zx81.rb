@@ -1,25 +1,25 @@
 class Emu198xSinclairZx81 < Formula
   desc "Sinclair ZX81 headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.59.0"
+  version "0.60.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sinclair-zx81-aarch64-apple-darwin.tar.gz"
-      sha256 "76b1ca0e5a67825b645cd0a3b9c1db54a420e86266d1064112b73e3324e33328"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sinclair-zx81-aarch64-apple-darwin.tar.gz"
+      sha256 "0e6c619fe58ec216a8dab796d835939ff88fda8983017a56d966bce6afeb1ae9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sinclair-zx81-x86_64-apple-darwin.tar.gz"
-      sha256 "8feb1973049ff37b34cea0cec9ca172f38fdc3b29cc6f6184e44b42ff77e32d5"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sinclair-zx81-x86_64-apple-darwin.tar.gz"
+      sha256 "36bf432a639fc3d0ff45394254a9b2b4b61fcebe2927fc68568cb57ecca50b83"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sinclair-zx81-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b74c72ba4312732db23cc5de127dc52281c8ff29eaa12c1826e53611a257ce4a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sinclair-zx81-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2be0a04d5bc991932ad0540c0d29bd8607e82e9b719131f2550af079f9a1d420"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-sinclair-zx81-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3443bd2b78d2015971e4e0da00f8b26ff3d7f358fc41c2366bc90e83adc60180"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-sinclair-zx81-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "02b109df82a925e414226913c708f15105ae415f731cfc95fe45fa6e28bf1900"
     end
   end
   license "GPL-2.0-or-later"
