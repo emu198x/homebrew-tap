@@ -1,25 +1,25 @@
 class Emu198xSpectravideoSvi328 < Formula
   desc "Spectravideo SVI-328 headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + AY-3-8910 + 8255 PPI"
   homepage "https://emu198x.github.io/"
-  version "0.58.0"
+  version "0.59.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-spectravideo-svi-328-aarch64-apple-darwin.tar.gz"
-      sha256 "3892057f89210f8c9bd41148be96e33b7b17f890d21b4cca6889e6b4da8ca6e6"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-spectravideo-svi-328-aarch64-apple-darwin.tar.gz"
+      sha256 "4a07a855daa2769a13bc1ab1e88290605e97c2bc80fb69a81c1cb9994bfe9575"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-spectravideo-svi-328-x86_64-apple-darwin.tar.gz"
-      sha256 "4ae3a9a936408315e64fb1926b1fd9f46368374f0d08f1f1344b393ccd223ad3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-spectravideo-svi-328-x86_64-apple-darwin.tar.gz"
+      sha256 "d5948c7a7dbf0df28acc849398efd1d896b669bb6d18826adbcc412c97a6ad49"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-spectravideo-svi-328-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f775e0a3a9d0f46d3365e45805dd1460bb39608a60010fc5e4b81e08782c8ed8"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-spectravideo-svi-328-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5038cfd8592c0576df1e3caa77a0d4637d4f0a7c1e208959101c76c4e1a94ecc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.58.0/emu198x-spectravideo-svi-328-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "279bdf00294d1c761098dac438ffd47ea4c4cd6ad6c23f5827c832df87826e48"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-spectravideo-svi-328-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2ce328882ea31ec972bf41be3fc41860ea6d2d0f64ddb4a0476799be11b6ea0b"
     end
   end
   license "GPL-2.0-or-later"
