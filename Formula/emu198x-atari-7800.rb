@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.55.0"
+  version "0.56.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "66d317da494ff2f1fe0e0bc9e5ee17a06ed47efad0b7dc9a106cb95f0db61128"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "813c8e7619f32bb27d1370d0589b566ae19215bafe7692e4d77b9fc77b3f071b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "ad1de5708414b6f272ff3dd366d464c51c2f728528357466457949328e8fb42d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "3f1ccf217c6e91ecfeddc03d897040e4cb0c1690704444fe88d75f7423c1b1a2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a3f0286e851a01d77d3b8f400f923bc68b3e6bf8269284fbc1f8298ccfb58666"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "25d7af245aed9b42741774a0fb719ecbe1d7e2748e633e89c8688c3950a6f19e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b0c7695957ef725f65199d83fb206fd8b38e62b351bacb26293892a602d7a729"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e5fafa7634c5bbbf9020a8c8d853db9ef0ff7832f9cf0e99381ee0b4ce0d6b1d"
     end
   end
   license "GPL-2.0-or-later"
