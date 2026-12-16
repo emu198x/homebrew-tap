@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.55.0"
+  version "0.56.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "0fefd0d6233014bacbd351bbd331e7006866f7b2fc622b9074a6c98d2abe814a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "e41edb9a700315b2d04d27193fc4fb472d427e3927505357ef34c7c7dc06df9a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "80ea26ec04e5935296fd2f45ca3c481525cb5688022665fa3d8d6df02a743168"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "b0adefba01cb50b152502e1141da72c00be19f06123742d5cb09b9e7b77ed854"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f726964b17fc313248a439a11a26c8b4d7b5f0925edb6fe6e205ff5933e93f70"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c5fafcb2acad23e56842692e1e0031b34b825032a24c51d78ca6d827109f31f9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.55.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4efc7a833e288beb1b88cf314b572e758cd0f386a9e3225e7dfb8bada469f0cf"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b6219c6182962c89aad8960ca5cd987b05112c802ac5b5762d9c12f720c891ca"
     end
   end
   license "GPL-2.0-or-later"
