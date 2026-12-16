@@ -1,25 +1,25 @@
 class Emu198xTatungEinstein < Formula
   desc "Tatung Einstein TC-01 headless runner with shell-backed script + MCP parity — Z80 + TMS9929A + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.60.0"
+  version "0.61.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-tatung-einstein-aarch64-apple-darwin.tar.gz"
-      sha256 "a8fd603bffee69e534f44a00a6c528b0ca70ab198f21d41ae81e3ef9e7e3bf0f"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-tatung-einstein-aarch64-apple-darwin.tar.gz"
+      sha256 "5ff458ba83b3c2ff296b2c0afddb0773628c62a5600ee2bc79fcf126503888ae"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-tatung-einstein-x86_64-apple-darwin.tar.gz"
-      sha256 "1c254c2e7e6f387bd5cf042c7ca7b3caa4ea5fc32ebdfeefed5711b80c274a65"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-tatung-einstein-x86_64-apple-darwin.tar.gz"
+      sha256 "16a53a80bb44951341ae70c2659364eb7e4f0e038b3efddca8e86ce7bf62147b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-tatung-einstein-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "710b4cfe80a30ecb20a1a98c23d2b2320fe2f8ff29a9c6cf2eef56457b663ef1"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-tatung-einstein-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ad9609a7f927d836dd83ae42a3e4593c616e84f57222ec95fa5cafd216f3416b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-tatung-einstein-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4f8d73f1f9e8ff707ee1d8cd95e116d288da0a94a4df662f294206981a528313"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-tatung-einstein-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "518adb08c49497010684cc12cf0497f7c28ff739f1985434739cc474754c49ae"
     end
   end
   license "GPL-2.0-or-later"
