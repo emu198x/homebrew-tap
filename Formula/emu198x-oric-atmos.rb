@@ -1,25 +1,25 @@
 class Emu198xOricAtmos < Formula
   desc "Oric-1 / Atmos headless runner with shell-backed script + MCP parity — 6502 + ULA + VIA-6522 + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.59.0"
+  version "0.60.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
-      sha256 "dc1689bc1516b372b96a7e7d33f26dfab828c2c8cddf099faf743bc0cd3e5371"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
+      sha256 "34a16d64557e529ac5196facd81e1f937ca540e5c5340776bb76f267cc8102a3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
-      sha256 "0fd5fc2368d1f96327fb9c08c72b9f2161994c29cb0e65d83657088b395f93c4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
+      sha256 "f4338972b4bac6f441fe6b354427d8c6fa240844dfcca741746627142acbaec8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "eba183dedb81fe8e95e175401ae7ef8b1892fb8f276e39dd01639fe43fa5c2a6"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7358c2b9372d5a09de181dcb58f179dd04ac319ac8ca4ea356584621b15ef835"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.59.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "86ff1fde663af0c5745ea9bb702797da6bb40e30100790d95c514155475e0271"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.60.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3e5ff9564a02616c47a5023996bf4d7f7cb6de1f1290ac0c0a6e14f8d24dfac1"
     end
   end
   license "GPL-2.0-or-later"
