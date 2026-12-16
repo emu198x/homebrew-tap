@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.56.0"
+  version "0.57.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "813c8e7619f32bb27d1370d0589b566ae19215bafe7692e4d77b9fc77b3f071b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "76dbd0de4951bc75983dbd7a6739a307f3f451e3954b1eff95e41234a1d692ba"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "3f1ccf217c6e91ecfeddc03d897040e4cb0c1690704444fe88d75f7423c1b1a2"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "c0f14ebd2477f256e811868e6c447cfa719cee52fe98de5cc1e495c95225521b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "25d7af245aed9b42741774a0fb719ecbe1d7e2748e633e89c8688c3950a6f19e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "35c22c32e18382fa4d4bd2ade7d7ebe7eb3acceae5c8e9cb4972f8330a38a644"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.56.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e5fafa7634c5bbbf9020a8c8d853db9ef0ff7832f9cf0e99381ee0b4ce0d6b1d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.57.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0f148479918c09c24f10d17f65f171f585368fcba52b49a0dc551f8ba1c5c64a"
     end
   end
   license "GPL-2.0-or-later"
