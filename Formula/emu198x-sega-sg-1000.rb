@@ -1,25 +1,25 @@
 class Emu198xSegaSg1000 < Formula
   desc "Sega SG-1000 emulator with native UI, script and MCP surfaces — Z80 + TMS9918A + SN76489A"
   homepage "https://emu198x.github.io/"
-  version "0.61.1"
+  version "0.63.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-sega-sg-1000-aarch64-apple-darwin.tar.gz"
-      sha256 "aa095d3ee3996436b61650fce084cec89ced360e7331d31428020f944795fb36"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-sega-sg-1000-aarch64-apple-darwin.tar.gz"
+      sha256 "b1567be596c8085327931c6f326e8f5568ef51cc83db7a7af92ea383f8ca2911"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-sega-sg-1000-x86_64-apple-darwin.tar.gz"
-      sha256 "e4f803a7a01c2046b0ad9e2aa54be105c66b14f0321a03523f38e21799510214"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-sega-sg-1000-x86_64-apple-darwin.tar.gz"
+      sha256 "69632a2da152ab6424f6a16b66916b75de3e43f96a346af17d80d8151d9e4541"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-sega-sg-1000-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7d53360627635ad82df497fe83a4f1e3126bf28b090b8d931feba150717d02bb"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-sega-sg-1000-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "819fd4794b69ba65a3da0a2b044ada5487f86596f9e8b06534ae1d22d9b1e76e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-sega-sg-1000-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a9b6381f902dc8979f2c7cb8f68fad972dcf9ca4ee14bd281d4eea054010bc88"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-sega-sg-1000-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f8862a314fdad8b9af9be047c038a980bd9fad9bac2cb3ff9e4f7c3c77742b8d"
     end
   end
   license "GPL-2.0-or-later"
