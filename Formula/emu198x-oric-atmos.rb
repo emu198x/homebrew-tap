@@ -1,25 +1,25 @@
 class Emu198xOricAtmos < Formula
   desc "Oric-1 / Atmos headless runner with shell-backed script + MCP parity — 6502 + ULA + VIA-6522 + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.61.0"
+  version "0.61.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
-      sha256 "913969f27a2127d6587cc3d296607f8680e956e1a9a03258cf264fc87d8d4b61"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
+      sha256 "3ab2a880cf5b219a3c691054f535f1c87443f41f40ebbddcac5a0cb3b3e25929"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
-      sha256 "24e5646227abc4e6ab0b32fade6409eb1b3d6a1d2607a22ae0791baa79de5800"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
+      sha256 "660ea690db97c58bb84ebdbea7039dd84883eeadf11bc00e848ec378369caf11"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "54a81e203a2526d892fd62740368a5933e0d757c885ed4d10bd74c1403556520"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5a79ceb3c79764f0b6688ab7cf0e2f957a83b46b26264d9c862698022aafcc76"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b8ef2837411be194c06ebd2b6624fa58e32af3b30c73f2cfa9a060432c602d52"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3bf285849f823007c1daaadcac372f3d16354614a44ef8a50ec2ed25cd4d911a"
     end
   end
   license "GPL-2.0-or-later"
