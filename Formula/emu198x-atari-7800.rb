@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.61.0"
+  version "0.61.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "b0445f23fff2cf9793491310263b49528f53b7cde308c80ad513bd631e2bed0d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "daeb1483dedb56ecbec4c439ff3d7caab0b72e07265889a74dd13e6bb441a1f4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "b9f865f31a4031d06c60a5dc2c4b7623e4a8c2f6ddcc325c5dad66f58d289500"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "53225fbdd5f3c1dcb26080f6dd8e5134ce61db68f4e00478663d04433220875a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3144ffb9c8ae18acaad3b20c1e525ff1b2fe62e174b8da61e3878614d6538174"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d6aee33d582165c94a217b44294e6eb9ae469ec905dc34d6b2c8648289485c24"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3d4686f2d285ceb1f87ed629837f6f939653009c3e24a51c78f74ac85b91f9c2"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1da4fef3cb8e15c36276776a81330ac545f8445a7eb17b596490ec9f985c7159"
     end
   end
   license "GPL-2.0-or-later"
