@@ -1,25 +1,25 @@
 class Emu198xAmstradCpc < Formula
   desc "Amstrad CPC464 runner with shell-backed UI, script and MCP parity — Z80 + Gate Array + HD6845S + AY-3-8912"
   homepage "https://emu198x.github.io/"
-  version "0.61.1"
+  version "0.62.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-amstrad-cpc-aarch64-apple-darwin.tar.gz"
-      sha256 "6a3bbe65907be3a738b080ec677d94196a6c411fe102515f61089ae050ca59a2"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.0/emu198x-amstrad-cpc-aarch64-apple-darwin.tar.gz"
+      sha256 "89f70ebdc1b7b789196a3241505afd06a662cb79a8b5f54a5598f9c9a4a98d1e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-amstrad-cpc-x86_64-apple-darwin.tar.gz"
-      sha256 "40438d64737dc24f7c8bd90b5b44fba21718a47bac4514bf194cfafadcaef6a3"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.0/emu198x-amstrad-cpc-x86_64-apple-darwin.tar.gz"
+      sha256 "74f9f50fad3ae00560111e2d74ec5d9002942f11714ec62d121452c79bd226ca"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-amstrad-cpc-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7a220404f0cebf894755bf84b173995258423f2026e5165e125a2d555547b5b1"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.0/emu198x-amstrad-cpc-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4d816c2064c74dd1faaa0f18c099b84aa28fcb2b5286085453ba233676e7e80a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-amstrad-cpc-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "56c9e09526a4b5d2b01d1b618a33a77b0b83b981e5a65e82963fb720a3a15648"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.0/emu198x-amstrad-cpc-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6d137e005cb5eac1a749a8acaf63462710e2f837083c1e2ba2980c92bffb675b"
     end
   end
   license "GPL-2.0-or-later"
