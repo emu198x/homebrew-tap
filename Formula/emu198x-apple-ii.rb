@@ -1,25 +1,25 @@
 class Emu198xAppleIi < Formula
   desc "Original Apple II emulator with shared native UI, scripts and MCP"
   homepage "https://emu198x.github.io/"
-  version "0.61.1"
+  version "0.63.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-apple-ii-aarch64-apple-darwin.tar.gz"
-      sha256 "1fa5f1a5e8d1521599a8c816d0c575e4776cc57954569c0a9e2ec734b53af521"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-apple-ii-aarch64-apple-darwin.tar.gz"
+      sha256 "9d2806880580f9aefdb602dfc549aea11ea271235eee4aa8d9de377973bc7ae8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-apple-ii-x86_64-apple-darwin.tar.gz"
-      sha256 "6bac61c68f7fb6a2be053753f3c209292dfc5fc3703f2686503c0f02a29bc4b2"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-apple-ii-x86_64-apple-darwin.tar.gz"
+      sha256 "8f432d59ef840ab44bde63f11c108d3a47b44ddb2b328ae5d5bb07e746513dda"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-apple-ii-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7035d4d9050a35e5f012f7e724e77a3eb0a0137d3bfca30c4ac0ff2aba487ea3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-apple-ii-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "477640f56657f35fb00f0be609eff3a100c05608087d45a9c9d300302e6bb39e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.61.1/emu198x-apple-ii-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6d423f54e4b6baaf5cfc5bcb26649c1a7af1e3a2e4ed8db4e404aa45dcaf4b7e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-apple-ii-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1ba72aa19e942b7752ff6d867d14c118fb01786df022153f0c692d00dfcdd059"
     end
   end
   license "GPL-2.0-or-later"
