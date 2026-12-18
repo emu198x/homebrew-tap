@@ -1,25 +1,25 @@
 class Emu198xSegaSg1000 < Formula
   desc "Sega SG-1000 emulator with native UI, script and MCP surfaces — Z80 + TMS9918A + SN76489A"
   homepage "https://emu198x.github.io/"
-  version "0.66.0"
+  version "0.66.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-sega-sg-1000-aarch64-apple-darwin.tar.gz"
-      sha256 "8a01480cad98b39b3cdc923b21c346a5add9270da9b78784f618d26c90ba6788"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-sega-sg-1000-aarch64-apple-darwin.tar.gz"
+      sha256 "a0d1c10292321d50420ebaa1f171c5e72d48dcee0ccb2e97850b8fbfc5fcc715"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-sega-sg-1000-x86_64-apple-darwin.tar.gz"
-      sha256 "96868096dc6246e301e36cbda2c74665c213e8d6972c1441a48801bb7e06bcda"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-sega-sg-1000-x86_64-apple-darwin.tar.gz"
+      sha256 "78764b52559b3010bd5784cc3abe177a2f7289c7516f874c88e851b3f410302e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-sega-sg-1000-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "466f3c31a25dd51faf9d2e4f6574a6e7bef46fc3b02f456a71a63c121e82ac03"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-sega-sg-1000-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9077e19977964657f72ed369f895d5a0866be924f15a19b5af80b33ec6412d0b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-sega-sg-1000-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4ab3868980827ff985690a3b294d5ab4dd6ed8bb54232c17c828251f24503e53"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-sega-sg-1000-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "32f6efa180371c13dab414ab255aee83fc55455f502cd43000e968afcd23befe"
     end
   end
   license "GPL-2.0-or-later"
