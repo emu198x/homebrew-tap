@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.64.0"
+  version "0.65.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "1d0ac46c0ade24810332d36333450af292efc577acc3c7197fa3fe07162a9b5a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "4c4a47e9591efb7ed4ab66e9234ca8f2c707bcd2c5591d9aae99f6704e3eeaed"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "4cfd5a1591cdc8f17f2fbf5703597ba5fef1337ed29429a327d4e04eea31bc88"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "a4581336306169bd1f5bf31ed290f150ca2538634474f97ac62fa8e620b9d468"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1ae1fdb6d778d3f1687f50b56067e8e00ec4e23a4a5654addfeba9e7bfd3c739"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9c4a1968caa3b3387e8cf61ccf3e6adabf861ed6ddcbe10c6391270041d7db82"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4ef32d09226685be565abcc96f3ff5b1f71843e9faba73b773faabc2d8323b3a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "816793c6a2968f183749198d2c049cb10e3e6f03ba44ac9e435e1f6e6c91bf0e"
     end
   end
   license "GPL-2.0-or-later"
