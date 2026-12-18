@@ -1,25 +1,25 @@
 class Emu198xCommodoreVic20 < Formula
   desc "Commodore VIC-20 headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.64.0"
+  version "0.65.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-commodore-vic-20-aarch64-apple-darwin.tar.gz"
-      sha256 "31eba2adfda160e54b476ef260aca264753417aca78e12c3e5588a56e05e996e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-commodore-vic-20-aarch64-apple-darwin.tar.gz"
+      sha256 "2d51bf0661f8d5efb630b845abf646ba381dfa1375a5b66d8a45845b425cfa20"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-commodore-vic-20-x86_64-apple-darwin.tar.gz"
-      sha256 "3b8afcfa203481009dc1b952be1b47fb757da28bb464928716edb76464c63283"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-commodore-vic-20-x86_64-apple-darwin.tar.gz"
+      sha256 "7a70b54654046d274bb707a80597f0b0f7877fd5ed9fc2e14bb66f3dc4420d6c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-commodore-vic-20-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "67d224cb716db8a539c15cbb3278b6279b7a06aee0b4a3b64d83758d0c04784a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-commodore-vic-20-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b7ec7b81ba093ea228fb6d7ffbc78b81e3853f338ad1ff871a9f55613f984748"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-commodore-vic-20-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "62a477ee712afbd4b1a81f3f0dfb50abaa4bcb23254da5e7ff5bc43f40b2a791"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-commodore-vic-20-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "524b16c6b7bc20ed224026cb3cc8f4357fcdf3531724f7b5910e093b3bf9c3f3"
     end
   end
   license "GPL-2.0-or-later"
