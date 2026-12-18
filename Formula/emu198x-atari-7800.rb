@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.66.0"
+  version "0.66.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "3ee6e4e17d3f7f85970e82b94a5388dccf409f05f98074279442af8bca5adc6a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "8cc6ea2f288fbdb5a251999b1aa0e1a973ee7b8264c0538feee27fe1a0a2416d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "35574f3eabdaeab0966716d00be92a0995664635f628e570dcb0769fd6413133"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "fd66f6febe92e675a46bbf8b4fefadbda13cd8051bf856fc531faba255030153"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7d988699ef95fad43598cfee722984acaca7bf765a729868343f4f6cdfb12f40"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "73e96729f615860156ab647324e496b96031bf3da5f3fe59b58fd3024337dc23"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0d8b8578d8c64ef0557b717f028ea639fabece812f7736b1035533bbc9ea762b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7ba3241b71634586f528f4dab907a67bd39b2fa8e66834996dfe11fee7fddce9"
     end
   end
   license "GPL-2.0-or-later"
