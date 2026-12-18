@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.64.0"
+  version "0.65.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "55ba01a29b1ab1681012870ad596d5983cff3fa1fa9cebc7e8fd83a10447b9b0"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "0e7d358bcbd384c343685c6e414d275ae5252f65ec0204f3fda444cdba723f82"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "bcad12e571a92c895af48f233ea4df13baf4d0dd18369806cf877525242294a3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "a0d7eaf05bc33d7c6984c4270337b7bac3fae80929df5dca2df6e3a7d5fcc487"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "99bc9eaa060eb8662ef6321cd9f4ea9e1940816043e2bdf65d43410989ee463e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bd6baab3c0c6df1cf20ce8086ebd907cd9413d7f0ef43994753daa52d2b77b25"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b41da76f69472d7c4b0dc83b213802696ff06f4403d0aaacabaebf534dc27398"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "28f29b3dcc8ad3828b56df4ab314b4906d878d4144215b33e518cb3bb53a15f0"
     end
   end
   license "GPL-2.0-or-later"
