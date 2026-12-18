@@ -1,25 +1,25 @@
 class Emu198xTandyCoco < Formula
   desc "Native Tandy CoCo emulator (copied from emu198x-dragon)"
   homepage "https://emu198x.github.io/"
-  version "0.63.0"
+  version "0.64.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-tandy-coco-aarch64-apple-darwin.tar.gz"
-      sha256 "22c972d5d1cb0719622b95c9bad2d9218e5708baff5a4589d0070a8e8deda531"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-tandy-coco-aarch64-apple-darwin.tar.gz"
+      sha256 "a1d52464a73de8cb36cc392b602720dc565abb49756aed8d494b60a773c3fa24"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-tandy-coco-x86_64-apple-darwin.tar.gz"
-      sha256 "8a5bf81325d00f58e5107a8f7e9eef4bf87a6baf0481179b912a50631c577670"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-tandy-coco-x86_64-apple-darwin.tar.gz"
+      sha256 "cf07b3223d0af77b4d2cd0c2e8c160333be2065bec3175ccee752726b3ff8072"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-tandy-coco-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b063e5e31c30d80e40eda4d496d940845e7d433cc2d60703ec3bdf6666f7be98"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-tandy-coco-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e34e644c648334c4c68d12bb849c07a608ee2b0d54e3c2f9ea40ed7a62bb0a4f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-tandy-coco-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8c646a99388bc51197921238de853691890b2425c4cc97bc169582953e113206"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-tandy-coco-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9e01c6a84dff55ec9e39f9f92f5aec33d85461f0a8d009f37928be614a7252be"
     end
   end
   license "GPL-2.0-or-later"
