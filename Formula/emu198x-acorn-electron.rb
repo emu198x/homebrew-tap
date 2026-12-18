@@ -1,25 +1,25 @@
 class Emu198xAcornElectron < Formula
   desc "Acorn Electron headless runner with shell-backed script + MCP parity — 6502A + custom ULA"
   homepage "https://emu198x.github.io/"
-  version "0.63.0"
+  version "0.64.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-acorn-electron-aarch64-apple-darwin.tar.gz"
-      sha256 "63acc1ea95b7b97004605a673530f3f929e477a0371938bf625d4aa350100d85"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-acorn-electron-aarch64-apple-darwin.tar.gz"
+      sha256 "f0fa542d68c14d32fcc969ec74505917450cda31110497f42ddad36c13e7aba6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-acorn-electron-x86_64-apple-darwin.tar.gz"
-      sha256 "6b3c58a618a7e8733074d56e23edabeb15c7180ee6aed12c5cabd6504714380d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-acorn-electron-x86_64-apple-darwin.tar.gz"
+      sha256 "4a418ab5c6bc25dd893a33ec5bf2226ec3583b14285691d4c50059db85068bb4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-acorn-electron-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1cee46c6408f51a79290af590045bfc1e3bd325ea3971aca693b33eae7f14972"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-acorn-electron-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "aa5cb961ff63c6f81a1e4da01f67fbb5339495348359b321bae74ffbb4d2ea8c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-acorn-electron-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5bf9829a7045a8008d39504c1c098da98d9764e7134dd90d3139ecb5fd2ef6cc"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-acorn-electron-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "36207731b0bb3ae4b35c73bc535bbe3329cb340e2e6cabe06e83b06ff93a49e8"
     end
   end
   license "GPL-2.0-or-later"
