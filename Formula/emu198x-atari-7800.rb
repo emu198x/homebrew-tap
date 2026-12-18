@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.65.0"
+  version "0.66.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "4c4a47e9591efb7ed4ab66e9234ca8f2c707bcd2c5591d9aae99f6704e3eeaed"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "3ee6e4e17d3f7f85970e82b94a5388dccf409f05f98074279442af8bca5adc6a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "a4581336306169bd1f5bf31ed290f150ca2538634474f97ac62fa8e620b9d468"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "35574f3eabdaeab0966716d00be92a0995664635f628e570dcb0769fd6413133"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9c4a1968caa3b3387e8cf61ccf3e6adabf861ed6ddcbe10c6391270041d7db82"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7d988699ef95fad43598cfee722984acaca7bf765a729868343f4f6cdfb12f40"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "816793c6a2968f183749198d2c049cb10e3e6f03ba44ac9e435e1f6e6c91bf0e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.66.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0d8b8578d8c64ef0557b717f028ea639fabece812f7736b1035533bbc9ea762b"
     end
   end
   license "GPL-2.0-or-later"
