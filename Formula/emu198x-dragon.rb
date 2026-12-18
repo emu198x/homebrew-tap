@@ -1,25 +1,25 @@
 class Emu198xDragon < Formula
   desc "Native Dragon 32/64 verifier with interactive UI, headless harness, and MCP modes"
   homepage "https://emu198x.github.io/"
-  version "0.65.0"
+  version "0.66.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-dragon-aarch64-apple-darwin.tar.gz"
-      sha256 "bf29d19a40566f26ef1d380a858a52371408a51ff73418038833681297c77a7a"
+      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.66.0/emu198x-dragon-aarch64-apple-darwin.tar.gz"
+      sha256 "9b268d58ddc6cdf1b581c9583d014d5b31c86defbaacb2277acc31973f49e2ec"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-dragon-x86_64-apple-darwin.tar.gz"
-      sha256 "0dd62e59b269701a8acf57103cd8a01d060bf7dfff77da16a0e81099e50e4dcc"
+      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.66.0/emu198x-dragon-x86_64-apple-darwin.tar.gz"
+      sha256 "53949fddce91018f9049c906d45be0dc8b68a5d39a9c0c23910d86874579c742"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-dragon-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "db37d8a7014f16ac6ff82098b14f291fb0405321e80cea91e0cbd9c9aba1de2b"
+      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.66.0/emu198x-dragon-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a5f7ffd4e54d9fc7f63e6186ca53150fc46bde1c64ca4b916044b0749aba1fc6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.65.0/emu198x-dragon-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d115206abecb12f56b675d3632961e696728d10f1b49ff6a378270b35877a828"
+      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.66.0/emu198x-dragon-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "43ac5b2ad4edfa60a1268b4ff6610d56a2422d08ee33bd24c3603514340b1884"
     end
   end
   license "GPL-2.0-or-later"
