@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.63.0"
+  version "0.64.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "4ce831b00de5da6aeb0ea86dbd46e78793894a2911f6f327fbeba55d36a6032e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "1d0ac46c0ade24810332d36333450af292efc577acc3c7197fa3fe07162a9b5a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "31506d2b2185d710345d2f30fc4a960228e6888f5c569fd1a8c4ff4cf7317752"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "4cfd5a1591cdc8f17f2fbf5703597ba5fef1337ed29429a327d4e04eea31bc88"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "08f96b4ae8c83113a2c5c821873eca0a18ded5ec68d34072b3054d8c05d7919b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1ae1fdb6d778d3f1687f50b56067e8e00ec4e23a4a5654addfeba9e7bfd3c739"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "884e36a763fcce7983d361eebaf0bfca27dd6cc43f51073c70fe4b8f0f2f8363"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4ef32d09226685be565abcc96f3ff5b1f71843e9faba73b773faabc2d8323b3a"
     end
   end
   license "GPL-2.0-or-later"
