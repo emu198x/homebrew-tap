@@ -1,25 +1,25 @@
 class Emu198xColecovision < Formula
   desc "ColecoVision headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + SN76489AN"
   homepage "https://emu198x.github.io/"
-  version "0.63.0"
+  version "0.64.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-colecovision-aarch64-apple-darwin.tar.gz"
-      sha256 "65f4d56c3ad6c256a22e5f55de243885f00327ece3fcc78ab8d659eabcd48b25"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-colecovision-aarch64-apple-darwin.tar.gz"
+      sha256 "bd3359bb87e0368c745dcaedc0c67a6f2289a15195feab1fb3b7141468cff922"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-colecovision-x86_64-apple-darwin.tar.gz"
-      sha256 "df871b6710601e07fee425e46e40dfa48d226589791ec1b73693063826265066"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-colecovision-x86_64-apple-darwin.tar.gz"
+      sha256 "4a144d39fb3a345ce62066b8f718bc870c10f7af710e21f8dbc328cf71453415"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-colecovision-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ffb21db52eaa11f380acb65be11a02984ccb0d5dfcc250cd3df4bca04185847c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-colecovision-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0a6d02209b91ca63bac58071f1ddc5ed6d251ca8dd389b8c4dd7a255397b21a8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.63.0/emu198x-colecovision-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5ff87885f389f470b50e182df849614321b86da218cddc9e3cca2596799e8456"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.64.0/emu198x-colecovision-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0b1885d0cedca050cb52fa054dcd9fbf796038ef847c2cbc853120f2b67dcb44"
     end
   end
   license "GPL-2.0-or-later"
