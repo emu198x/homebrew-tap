@@ -1,25 +1,25 @@
 class Emu198xTandyCoco < Formula
   desc "Native Tandy CoCo emulator (copied from emu198x-dragon)"
   homepage "https://emu198x.github.io/"
-  version "0.66.1"
+  version "0.67.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-tandy-coco-aarch64-apple-darwin.tar.gz"
-      sha256 "4b7fa8dcb09bfa76e40750e494bf796324705744c8268a192c80c7bbe471edaa"
+      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.0/emu198x-tandy-coco-aarch64-apple-darwin.tar.gz"
+      sha256 "914c486d861bb3eb3f7c7d13d92865c5f56678d65f7121e4fe7209f9b56df390"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-tandy-coco-x86_64-apple-darwin.tar.gz"
-      sha256 "c36f45f326475043d6fe23d3c175b5e27460b08366becd9f4d05500ea6460212"
+      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.0/emu198x-tandy-coco-x86_64-apple-darwin.tar.gz"
+      sha256 "40dcb106f910b7f9c2367f0e0dd153d1b260fee7e7ce25057da6044fbe181bdc"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-tandy-coco-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1bcb7cdb80e6541ec0cdbdfca3c8f4b18ca7e5a4b1a1b30fa4f73fb70baec6b6"
+      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.0/emu198x-tandy-coco-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "15e8d8ccb67cb715cd58037b40e135c3152724931b438429dfd943e0ee37c55a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-tandy-coco-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3a83e75d7e4c0626d3752b9af31b9a76892fae1f67a803e178995acec49a7e4e"
+      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.0/emu198x-tandy-coco-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5a77f7623ae964c74367c1f6a2ce7eee171d914980797ff2bb1cb82e72ffe1f6"
     end
   end
   license "GPL-2.0-or-later"
