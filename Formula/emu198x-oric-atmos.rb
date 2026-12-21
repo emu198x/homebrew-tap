@@ -1,25 +1,25 @@
 class Emu198xOricAtmos < Formula
   desc "Oric-1 / Atmos headless runner with shell-backed script + MCP parity — 6502 + ULA + VIA-6522 + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.67.2"
+  version "0.67.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
-      sha256 "f36e1e5306f487b006f685b6c97bc3b0e610dd59d5c21d0aa51264a2532a7cfe"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
+      sha256 "24dfd650491ccab2673e89ac134f9b0dfe80d56236d91ac62f8ba36e865a9951"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
-      sha256 "711d07773853df0268f51fe9a84ae437ab33c706b48c3e1c26dc445f1938fa62"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
+      sha256 "0f8c8e417422ee18c72ae44bb0bce375deb1f2bcc76a0a0d6f0832c1cfb0267a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "98faf8ed33de7ec0a6b2f63a8019c1691d99ed2a974820c3958e8ae041ca85dd"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "27e9c8cc95082c1c4f8c1436f527a230aac3982689f9e4e52110f76a8a33cde2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "91ea1288ca19e3ee5e9a099ee62a2091ca26b1a5116b3f3e3d3135309426ee51"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d0232305729516bbfbd6c0dbef6ef68de082850d29b7ce216c2e1e2d557d4d7e"
     end
   end
   license "GPL-2.0-or-later"
