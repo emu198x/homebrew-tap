@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.67.0"
+  version "0.67.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "fe7e554d707c39adb11af9224fafd9ddd2c85929c1599d13bde85e65d2870621"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "5c803fc980770c24aab70e9d570964f47a7ce19a7249510c13c8b5e863da4b42"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "b23854d0c81d77e56646d5ea2fc09f581cc4731c1b82fe04cfe77451ffffc4ec"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "80e4dbfdabe7e44778aeacb2aac3e7aac1597b4860f714aefe62c2ff3d3ed1de"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3bb99579f252b350a65dc10487fc7430ecd74cdaba804c820f960dcbc5864f71"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bfaa0480b5751ce69474f496bc743880d2d95e4b3a59bca22737ccaaea28e77a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9954444b6c3846753d01240f86fea890a0c2fb30a1f9aa71c0b6fd2688eafda7"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9f97b081fc0e96858051efdf1e68240d19a54e1631f29c2cfd79e8787022681d"
     end
   end
   license "GPL-2.0-or-later"
