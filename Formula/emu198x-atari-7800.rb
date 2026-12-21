@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.67.1"
+  version "0.67.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "1d04d51e750daf478c1ae1218b280b1fb393391bee28f70473a08aea156c3096"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "98338d0b502f97750a4c6910f921230626d43367edef9602ed8fa45d9c620654"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "6c5ecfec95f23801979edf444c23de5d4b3ea45289fce29a362ee8d14777e30b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "ba9b8936611d584cd34cc774e7bb2d8e860bb30224c39fd82eb9d90af0f48f4e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a323941a16d96eae5cbb178106d27ca26655c52c6350624ea4c5e32f8b0924f8"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "eee388915ecd38c47752f0a938eb0b543ff92184b26f0e8d345367ea6244c757"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f7d2636848b02cd8f99ca7089351edbae4ff9c3948484ffe9d46155e3fcc5df9"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "206ed30dbcf05f3069c5ba6fdbb258fbc55100229648c3022154a7da10fbcc5d"
     end
   end
   license "GPL-2.0-or-later"
