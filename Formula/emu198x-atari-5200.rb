@@ -1,25 +1,25 @@
 class Emu198xAtari5200 < Formula
   desc "Atari 5200 SuperSystem headless runner with shell-backed script + MCP parity — 6502 + ANTIC + GTIA + POKEY"
   homepage "https://emu198x.github.io/"
-  version "0.66.1"
+  version "0.67.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-5200-aarch64-apple-darwin.tar.gz"
-      sha256 "ab627cbe6867a0166181c82daa9e9a3e932aca43e6ec04a80e2a7d396128f4c4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-5200-aarch64-apple-darwin.tar.gz"
+      sha256 "8da81ad5536fc405e9d846a901969c08818bba215160d81ef76c29a026079d0d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-5200-x86_64-apple-darwin.tar.gz"
-      sha256 "e6740870003dff3807d4630804f833253e4fe31d7e4feafc5c0d7b2921945bdc"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-5200-x86_64-apple-darwin.tar.gz"
+      sha256 "5effafd8e1b2d8cd8ef9a07e5170a62d4d5153f904101948b59c097ce4b598a4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-5200-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4567476d3b33dc4eed49acd4c3a6cd63ddb3a548e7d26113e3549851ddb04511"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-5200-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "dc56238ba170d17d56a297948162262ab4acb27092dc0813a5772f6dbb2c7dcd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-5200-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "14807dad13fb9f92f54d4684e0ed01b053b60aa2a75bb06add10b2a944d7f5f4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-5200-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cd16f8aa1e40cb6d1eae898a5ce478784fa00f74328e370496999a74c3d18e86"
     end
   end
   license "GPL-2.0-or-later"
