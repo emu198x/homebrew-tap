@@ -1,25 +1,25 @@
 class Emu198xAmstradCpc < Formula
   desc "Amstrad CPC464 runner with shell-backed UI, script and MCP parity — Z80 + Gate Array + HD6845S + AY-3-8912"
   homepage "https://emu198x.github.io/"
-  version "0.62.0"
+  version "0.62.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.0/emu198x-amstrad-cpc-aarch64-apple-darwin.tar.gz"
-      sha256 "89f70ebdc1b7b789196a3241505afd06a662cb79a8b5f54a5598f9c9a4a98d1e"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.1/emu198x-amstrad-cpc-aarch64-apple-darwin.tar.gz"
+      sha256 "191cdb1df4505e8e03ba544bfee3a2740945ce6718d7abba0832939b22a1ae15"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.0/emu198x-amstrad-cpc-x86_64-apple-darwin.tar.gz"
-      sha256 "74f9f50fad3ae00560111e2d74ec5d9002942f11714ec62d121452c79bd226ca"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.1/emu198x-amstrad-cpc-x86_64-apple-darwin.tar.gz"
+      sha256 "cc9491a6852b1c6395d8f0194c4036cf47115f44c63d4ddaac8153ac753f4d04"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.0/emu198x-amstrad-cpc-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4d816c2064c74dd1faaa0f18c099b84aa28fcb2b5286085453ba233676e7e80a"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.1/emu198x-amstrad-cpc-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "df32eb8d14c44f29f1d6fb2dfcae08a1b1cd09e08c6d3948145ad89f843bdeee"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.0/emu198x-amstrad-cpc-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6d137e005cb5eac1a749a8acaf63462710e2f837083c1e2ba2980c92bffb675b"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.62.1/emu198x-amstrad-cpc-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b81f02291c375f92a10effbeda27c44a2952fdb72368e87e300903a1609336de"
     end
   end
   license "GPL-2.0-or-later"
