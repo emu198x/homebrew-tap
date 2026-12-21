@@ -1,25 +1,25 @@
 class Emu198xColecovision < Formula
   desc "ColecoVision headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + SN76489AN"
   homepage "https://emu198x.github.io/"
-  version "0.67.0"
+  version "0.67.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-colecovision-aarch64-apple-darwin.tar.gz"
-      sha256 "4670819d91e3f7ae69c983c7f8afa34ca067e45bebc0098bbb0d5f843384567a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-colecovision-aarch64-apple-darwin.tar.gz"
+      sha256 "712cfb13965c9c240c95b7bccbcb23458cf21cbf3633674567609358df025699"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-colecovision-x86_64-apple-darwin.tar.gz"
-      sha256 "6b11cf27077d30cc8b6869309fccff911db861b7d8cf17e2c61793a04e583f08"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-colecovision-x86_64-apple-darwin.tar.gz"
+      sha256 "65976de28113796568a8e930b4c2337a8125d668a2f8883a14b2ce47563b60b7"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-colecovision-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9fa0684d76f0179048904e39b28d08b11dbc026d6e4ffb9bfeff2c11352a44da"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-colecovision-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9334ba43a73d30405ed9dc9a854cf1514ef1d532a834dfb771cab2c73b9f851e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-colecovision-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0d30922785901102e69c4a0e789d39943f0f60c66b9774c04f415316f8af9dee"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-colecovision-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d3058341ac48cd2f6a94805d82ac669d6d1df22b8d4bfc4d5d5c14b908055828"
     end
   end
   license "GPL-2.0-or-later"
