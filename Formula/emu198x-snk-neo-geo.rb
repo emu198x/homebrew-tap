@@ -1,25 +1,25 @@
 class Emu198xSnkNeoGeo < Formula
   desc "SNK Neo Geo AES headless runner with shell-backed script + MCP parity — 68000 + Z80 + LSPC2 + YM2610"
   homepage "https://emu198x.github.io/"
-  version "0.67.0"
+  version "0.67.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-snk-neo-geo-aarch64-apple-darwin.tar.gz"
-      sha256 "5ca392cfda47d6459e332ac43f02c8b3599efbd1050aea7a32fae24ecb3ae568"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-snk-neo-geo-aarch64-apple-darwin.tar.gz"
+      sha256 "8db7e3ad03c7b562e6146f5c7eb9b5a2c646403efe22d4049f2bb93016e1fa8c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-snk-neo-geo-x86_64-apple-darwin.tar.gz"
-      sha256 "fa13b7b2c6b9a2aad31259d7943745af3510e38be300b180f68b3bfe10bae72c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-snk-neo-geo-x86_64-apple-darwin.tar.gz"
+      sha256 "43cacb41ec9523848e3f4c6dfdc3de68f9ce667adf35d6194b9b7182a184fbc4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-snk-neo-geo-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "155463132225ca6e838535418e5be81f01ba103d3a1552bfb8d13a2b50040b13"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-snk-neo-geo-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "41fffb7310596a3fa4becbbecb09bc5f516e8c954dda44e16d7f6a1dc04f633c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-snk-neo-geo-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "92f031ddf700a2f9f46d0f6c28889950feb6fb552ab5dcb4c737b61db10525f4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-snk-neo-geo-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "eb2fdd49f1fb27587d4941d01e76cd2545cfa9b57d8876bf12a39a239ca78234"
     end
   end
   license "GPL-2.0-or-later"
