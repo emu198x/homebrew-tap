@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.66.1"
+  version "0.67.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "8cc6ea2f288fbdb5a251999b1aa0e1a973ee7b8264c0538feee27fe1a0a2416d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "0f778abe0ce397911768566f8af61d811bfa204558149d0cdd708197a8371663"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "fd66f6febe92e675a46bbf8b4fefadbda13cd8051bf856fc531faba255030153"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "f1b532ac766e9f5d8b169fa3a919df539d67ca76b43cfe95fcf4a8a84e34036a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "73e96729f615860156ab647324e496b96031bf3da5f3fe59b58fd3024337dc23"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e2615323e6a781e0e801211252b8137aa9d5c82d979f0fa84855ce7e00a7d47f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7ba3241b71634586f528f4dab907a67bd39b2fa8e66834996dfe11fee7fddce9"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "35d6857d78944bd9e9ce6007f0b369b52deab2cf8637b2e74afc68ca9852e679"
     end
   end
   license "GPL-2.0-or-later"
