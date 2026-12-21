@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.67.2"
+  version "0.67.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "98338d0b502f97750a4c6910f921230626d43367edef9602ed8fa45d9c620654"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "5b40af77236e4a9c729999b9cb2e7b8aef6c2ec6b37c3304f5d7222f46a21443"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "ba9b8936611d584cd34cc774e7bb2d8e860bb30224c39fd82eb9d90af0f48f4e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "a3851ef1e2e1f1f7b0599db7f2e4980db174bf7dd633827e129e3b5c2c433f22"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "eee388915ecd38c47752f0a938eb0b543ff92184b26f0e8d345367ea6244c757"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bda3399340919863e91d5e67255a1be2ce6cdccc6e4ef6f8323fd54b334e2f00"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "206ed30dbcf05f3069c5ba6fdbb258fbc55100229648c3022154a7da10fbcc5d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a19fa65918bd60e85928b85f63a2431ea4ef366ddb15655f93933d04add818c3"
     end
   end
   license "GPL-2.0-or-later"
