@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.66.1"
+  version "0.67.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "c8d18a1010c14a47074be489793959e06e73ee5f3fb7ed89109daab7bdb0eba6"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "fe7e554d707c39adb11af9224fafd9ddd2c85929c1599d13bde85e65d2870621"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "4f53001fbc65089fed840253011b41423452d0a89098c61a0170b32ac42ca8d3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "b23854d0c81d77e56646d5ea2fc09f581cc4731c1b82fe04cfe77451ffffc4ec"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6a6200b145fec728237ad920b8f2690caa4a78475fb98d8c85336c279cd3d18f"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3bb99579f252b350a65dc10487fc7430ecd74cdaba804c820f960dcbc5864f71"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.66.1/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8eb3af683e078d4b9525da0e378d4c3a9d53ccfd5c1b93042c4fba4d8249d574"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9954444b6c3846753d01240f86fea890a0c2fb30a1f9aa71c0b6fd2688eafda7"
     end
   end
   license "GPL-2.0-or-later"
