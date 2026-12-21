@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.67.1"
+  version "0.67.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "5c803fc980770c24aab70e9d570964f47a7ce19a7249510c13c8b5e863da4b42"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "30aa50613e41fac32bc166951b30f001967d3e080d585ad28792e366378e842e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "80e4dbfdabe7e44778aeacb2aac3e7aac1597b4860f714aefe62c2ff3d3ed1de"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "f77d4a7206d6562c02e2ca9d77cae32be38bbf14e66dc70ecdb842cefc3314ec"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bfaa0480b5751ce69474f496bc743880d2d95e4b3a59bca22737ccaaea28e77a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "794ece47fed5b3996a73a3fdf1bba13cb393bb03d5b955f5da8e18182206fd75"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9f97b081fc0e96858051efdf1e68240d19a54e1631f29c2cfd79e8787022681d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.2/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cbf3b0a76ced8e7b314b662b818da2fee7b90532a259f3e1cf50191c098998f1"
     end
   end
   license "GPL-2.0-or-later"
