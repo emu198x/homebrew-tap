@@ -1,25 +1,25 @@
 class Emu198xAtari5200 < Formula
   desc "Atari 5200 SuperSystem headless runner with shell-backed script + MCP parity — 6502 + ANTIC + GTIA + POKEY"
   homepage "https://emu198x.github.io/"
-  version "0.67.0"
+  version "0.67.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-5200-aarch64-apple-darwin.tar.gz"
-      sha256 "8da81ad5536fc405e9d846a901969c08818bba215160d81ef76c29a026079d0d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-atari-5200-aarch64-apple-darwin.tar.gz"
+      sha256 "ccb30e193c068143a9f333708035d5ec5aad81f05fb653539890dd87d0ec16c3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-5200-x86_64-apple-darwin.tar.gz"
-      sha256 "5effafd8e1b2d8cd8ef9a07e5170a62d4d5153f904101948b59c097ce4b598a4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-atari-5200-x86_64-apple-darwin.tar.gz"
+      sha256 "f33552a22793dae8e12493407b4569aa5ccc9950a0babac7bdf0d9f47a7cb019"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-5200-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "dc56238ba170d17d56a297948162262ab4acb27092dc0813a5772f6dbb2c7dcd"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-atari-5200-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d8304ad4e0ac51ecff118798f218809029d90e9525c60d2aeb74f1915b11c848"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.0/emu198x-atari-5200-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cd16f8aa1e40cb6d1eae898a5ce478784fa00f74328e370496999a74c3d18e86"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.67.1/emu198x-atari-5200-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6bddaafb8985d5dedf6849cd94a122d00bfb4a0c9b212f8409d90095cabeffb2"
     end
   end
   license "GPL-2.0-or-later"
