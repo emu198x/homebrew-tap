@@ -1,25 +1,25 @@
 class Emu198xTandyCoco < Formula
   desc "Native Tandy CoCo emulator (copied from emu198x-dragon)"
   homepage "https://emu198x.github.io/"
-  version "0.67.1"
+  version "0.67.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.1/emu198x-tandy-coco-aarch64-apple-darwin.tar.gz"
-      sha256 "38f8d65b8da2c5a867def6467f92e30778f19b78a28b407917657304da475cde"
+      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.2/emu198x-tandy-coco-aarch64-apple-darwin.tar.gz"
+      sha256 "6d228fb2dbcbfbd9f291937abba74e6fdea3819be99c948c5882887c32557af7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.1/emu198x-tandy-coco-x86_64-apple-darwin.tar.gz"
-      sha256 "68b221a4a847f2ecba26c8ba9d04d1619a716fb3d5810cd98a69e385df773a51"
+      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.2/emu198x-tandy-coco-x86_64-apple-darwin.tar.gz"
+      sha256 "35e339d81ed36efa264b86298a2769dbfd3ccc99495c7be5188408565534456f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.1/emu198x-tandy-coco-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2980c01f658dffcedc54ece43c116ecbc755bdd4b9fa86a814b843591f429c5f"
+      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.2/emu198x-tandy-coco-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7724b2d9e8c841c32062ed270e017f6a101890a04c9b5ea270ccdf5a91c4143d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.1/emu198x-tandy-coco-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "887afa6b562aba5e925b153696c43dc69bd7adb7a06a96eabd99a5cb28b2156e"
+      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.67.2/emu198x-tandy-coco-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "060b7d497db66e556d06fd26bc49ba11b0a90eb694a758e788ec9fbc7a670b5a"
     end
   end
   license "GPL-2.0-or-later"
