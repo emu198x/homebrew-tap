@@ -1,25 +1,25 @@
 class Emu198xDragon < Formula
   desc "Native Dragon 32/64 verifier with interactive UI, headless harness, and MCP modes"
   homepage "https://emu198x.github.io/"
-  version "0.66.3"
+  version "0.67.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.66.3/emu198x-dragon-aarch64-apple-darwin.tar.gz"
-      sha256 "a6d34d7d68d73d38e356ffe3f9313a3c7bc99655f50c83c693e2bf1e9d27e021"
+      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.0/emu198x-dragon-aarch64-apple-darwin.tar.gz"
+      sha256 "cf5d262088d2d16080499760d184bbf8cfe7246e8d85b544b420aed8bde6871d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.66.3/emu198x-dragon-x86_64-apple-darwin.tar.gz"
-      sha256 "3c85448e6b173f64392bb1cae2fc7877133ea44776b20a8fa4f859650000ee76"
+      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.0/emu198x-dragon-x86_64-apple-darwin.tar.gz"
+      sha256 "b34f7a202be00089d120ef3c7e725d985e4a15b2210c226c9ced929a2c316117"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.66.3/emu198x-dragon-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c8514b9da932d010095365b467fa98f054cf9db4fad99bb2a5ed51369035e29b"
+      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.0/emu198x-dragon-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "01edfe9e3c3974f15451dd17b6ea534dda2f5bc53e646a1598b7123d61e3fe5c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.66.3/emu198x-dragon-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "564e75f62a659fbcdef47b6969d1aa8c2aa57834a90155a3824aac7063c10b49"
+      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.0/emu198x-dragon-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8a864fca787d28b9bd4a6de15df05840b1cdad401706ff361bb316b3fd15af19"
     end
   end
   license "GPL-2.0-or-later"
