@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.68.0"
+  version "0.69.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "58d347756315f66c19fc421ec380dbb38c5dc7a5c78249dcd51cc7251aaad89c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "263d58a2e777af04a30ed50a83ee1325e96697f17bbad81c29043d4e91fa349b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "64eb5e542ac334266b95d2c4879df5ad85c0afa481e03585193a672277844986"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "3ed70bb485ebffb7c6c07dd8ec529d20c5972afbca2a614f39728c6c81a6755e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b71f8625c5262dd5962b22cc42dfe2c65bdc5633f7e1de4e272673af9cf0578d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f43bb7d0d9d97d0a92f670527069870856f0097fdc5ac296a942b7c3412ef373"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "854d35d448c4c19ac4a3b89996b787afa1bd602ac712d3e77abb89f18919cdfa"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a1ddc2f251e27fadd128128d001fdd1a0c7083b1dc0e263e95653ebd54273227"
     end
   end
   license "GPL-2.0-or-later"
