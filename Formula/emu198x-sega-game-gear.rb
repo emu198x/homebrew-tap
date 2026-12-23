@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.68.0"
+  version "0.69.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "0199879f985ea0bd101074eb2ec1fd970de26a7d515c423f85f1e58a39bdfc8c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "ff1f1e0c5588f45e8af732de6eaabc45f5cdcf703b5f1a9fcad5aef7b301c0ad"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "eb980d0f4eece034b6768b31f4f8c69f683696505b32a83a46dae1f4bd0b48af"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "79777efe47397dc295b374d4388c5c08c7f5de8ef08e75811a84890b4ae4c0ba"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1051c50228d8e1e66b29d1e6cf50877a4bde12eb4dfe3d652771970913c61097"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2c386eeac75a9f1a29e5f6173f44599b353c9280212c455426ee65a7c3a26fce"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a79216de3512109cd17b222ee0910f2af42156390826738957ab4dcd99523569"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bd2e5e25d8d51400c4a78ee20d6467bc52b8a931d2f26a4be32226198d4ac3b1"
     end
   end
   license "GPL-2.0-or-later"
