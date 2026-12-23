@@ -1,25 +1,25 @@
 class Emu198xMsx < Formula
   desc "MSX1 headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + AY-3-8910 + 8255 PPI"
   homepage "https://emu198x.github.io/"
-  version "0.67.3"
+  version "0.68.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-msx-aarch64-apple-darwin.tar.gz"
-      sha256 "06857224c005cfae7ce269f218af0fe294b1a2008e719a2644e0d5daba513128"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-msx-aarch64-apple-darwin.tar.gz"
+      sha256 "27c88be7413c55a135febc7e27575e9aa211cc19a93467c2980db7ae6369156f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-msx-x86_64-apple-darwin.tar.gz"
-      sha256 "c134a6c6055f30a3726bcaf5848ff4feb4e29c5f0622609d887e5bf90f8bf390"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-msx-x86_64-apple-darwin.tar.gz"
+      sha256 "f72d687608c1572485b499bb00f5f1023706757ca8e159164599c61313ebbf58"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-msx-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a04e74f1425b4c54b0ac8eeebc3c0b700e9ed7e357e0190199e78cd1b62be9eb"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-msx-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "622e6f7d3d78c709a035983ed886bda895d8514f8fdd67a6ed3d5652ca172080"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.67.3/emu198x-msx-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "26a7be3a21ea499a952411a9463d9bde01a3ec3057fd0df66c50c37d0baae84e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.68.0/emu198x-msx-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "23a8d76bc5a5d7e284c0acc2da0e96fed39f1d76df4fb7299d211fbe469fa8be"
     end
   end
   license "GPL-2.0-or-later"
