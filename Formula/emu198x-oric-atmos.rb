@@ -1,25 +1,25 @@
 class Emu198xOricAtmos < Formula
   desc "Oric-1 / Atmos headless runner with shell-backed script + MCP parity — 6502 + ULA + VIA-6522 + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.69.0"
+  version "0.70.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
-      sha256 "199f2ba4af42f97398fc08b45f81aa39ad55401fffcdcad9655da9962bfc7d72"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
+      sha256 "b36cdb206810e90b4d00440b32b249b852416d41bc6015fc05e06b72b6d4f1eb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
-      sha256 "70cff2d1e45a44d8b11b89b735bf6c33d83a5aa68a3fb794e9afd6cfc08bc853"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-oric-atmos-x86_64-apple-darwin.tar.gz"
+      sha256 "e1d3fce24684c9f6ea02fb7f023b4918b8df602d1c8be55d11f3f19cec201514"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5c2a65ed09d729d9cb7c81636da4d7931abf93dad21a2446f8582c9f1d18f0fc"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7974e7cddf964e0cda62a77615eeb1ce59ead4ef8894c2ef6229525dda95df25"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "25027f4c3bdab621286958049fc045678bd958e6baa8d578789a49183ca9ef3b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7392b5625e6e00a159f68953cd12aa7b9315d7a249dfcc8649cc72e769b87cc8"
     end
   end
   license "GPL-2.0-or-later"
