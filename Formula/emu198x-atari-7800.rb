@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.69.0"
+  version "0.70.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "263d58a2e777af04a30ed50a83ee1325e96697f17bbad81c29043d4e91fa349b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "29ac6cbdbf99cd0fab904ac485d41619518a37cdf7ecbcc4ec7ddc21fa0fdf59"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "3ed70bb485ebffb7c6c07dd8ec529d20c5972afbca2a614f39728c6c81a6755e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "472bcd2f068ad94636a70677fc863aa3b3dd2e477fe7bbbc50294e6777959eb5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f43bb7d0d9d97d0a92f670527069870856f0097fdc5ac296a942b7c3412ef373"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ed66d46d4e885cd0f458d8899ca516fcc418c36c02db802293d2188e9ed4697d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.69.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a1ddc2f251e27fadd128128d001fdd1a0c7083b1dc0e263e95653ebd54273227"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9811b065c037f486ff28fb7820f57ca98b599cb3ffcf7916cfa3818c7df136ee"
     end
   end
   license "GPL-2.0-or-later"
