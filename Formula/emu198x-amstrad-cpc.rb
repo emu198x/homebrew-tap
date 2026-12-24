@@ -1,33 +1,30 @@
 class Emu198xAmstradCpc < Formula
   desc "Amstrad CPC464 runner with shell-backed UI, script and MCP parity — Z80 + Gate Array + HD6845S + AY-3-8912"
   homepage "https://emu198x.github.io/"
-  version "0.63.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.0/emu198x-amstrad-cpc-aarch64-apple-darwin.tar.gz"
-      sha256 "13fbe0cba532e0ddfe0c19d9a9175d3b397351ed280cee00b9688f0329c34193"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.0/emu198x-amstrad-cpc-x86_64-apple-darwin.tar.gz"
-      sha256 "eb1a8c9fa6ec9f9027699bd4566751542ed3efa2ca9c4b1402829fee95a40130"
-    end
+  version "0.63.1"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.1/emu198x-amstrad-cpc-aarch64-apple-darwin.tar.gz"
+    sha256 "1f170dfd3d7630002a2c4351d3fe37326bb1d231bdfc04b33ab3cd1dc231aa2c"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.0/emu198x-amstrad-cpc-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "beee57a1e932e6ebf28b614c8462f915d81e711a417867a4277eb376313bcfe6"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.1/emu198x-amstrad-cpc-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b472ed4f6632676e44287fd4228eb992e8098b6b56c5012cfd46fc3278447261"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.0/emu198x-amstrad-cpc-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7be5a8ee584b4f3d746c95fb6f65d9a84b31875a8bbbb7c35e77aa4f472bfd1c"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.1/emu198x-amstrad-cpc-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d74234105745fedee607cc37ba61b26051a9a7c5924ee74e5c286e86b91f0d8b"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.0/emu198x-amstrad-cpc-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.63.0: https://github.com/emu198x/amstrad-cpc/releases/tag/emu198x-amstrad-cpc-v0.63.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xAmstradCpc < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-amstrad-cpc"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-amstrad-cpc"
     end
     if OS.linux? && Hardware::CPU.arm?
