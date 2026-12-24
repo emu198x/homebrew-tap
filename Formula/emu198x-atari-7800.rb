@@ -1,25 +1,25 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.70.0"
+  version "0.71.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "29ac6cbdbf99cd0fab904ac485d41619518a37cdf7ecbcc4ec7ddc21fa0fdf59"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+      sha256 "cc7bb30dd4d7b5683a9323e69d69f3406c1d3dfcdcfa7689b08df8c2964f685c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "472bcd2f068ad94636a70677fc863aa3b3dd2e477fe7bbbc50294e6777959eb5"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+      sha256 "9967fe135b9532eef76eb4d6b8783f994258cccfec67b51561bf8194d6b85db4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ed66d46d4e885cd0f458d8899ca516fcc418c36c02db802293d2188e9ed4697d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2f3e45dbe92e06cc97bfb46c7b0bc5c9ae8979378fbaf8d8d88c92600e1fe4b3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9811b065c037f486ff28fb7820f57ca98b599cb3ffcf7916cfa3818c7df136ee"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "896818ef71a0dd98091eb12f9bdd32db7f9be24ea6d7d31f10ad53e062da872c"
     end
   end
   license "GPL-2.0-or-later"
