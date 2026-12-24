@@ -1,25 +1,25 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.70.0"
+  version "0.71.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "25a57f9dc7a934f4cd8d4e294085903028f70c5f03b0a4abf482db370981d95b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+      sha256 "4219e1690c9674020ddb9fc2a905bdaf937f1291367104b708bd28676d97625c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "16e03a4d6c43ba2f332c8137e8f8adc7e81418f31e64fe46193696715ad25c26"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+      sha256 "c67bd037c2ebd9bd3e645303b7201ad0396bb0f38f46dd173911b3e5f5018150"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3544a6eb304216cbb524f47aa00bc36cfee5c01b82eaf7b5a79dc82f576454a3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d4a08360283716ffaf93b9344e5fd3502cbeeaee7c54d3685745d5304c44755c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.70.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cc51e99eec8f0194d1abc86d720932a21dfe2981868cd9bbdfaf9d7f268db3da"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c1740215e3cd834de11817e1981187c8399944662fc9d5a8c0a79bfb7434ca25"
     end
   end
   license "GPL-2.0-or-later"
