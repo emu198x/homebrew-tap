@@ -1,33 +1,30 @@
 class Emu198xDragon < Formula
   desc "Native Dragon 32/64 verifier with interactive UI, headless harness, and MCP modes"
   homepage "https://emu198x.github.io/"
-  version "0.67.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.0/emu198x-dragon-aarch64-apple-darwin.tar.gz"
-      sha256 "cf5d262088d2d16080499760d184bbf8cfe7246e8d85b544b420aed8bde6871d"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.0/emu198x-dragon-x86_64-apple-darwin.tar.gz"
-      sha256 "b34f7a202be00089d120ef3c7e725d985e4a15b2210c226c9ced929a2c316117"
-    end
+  version "0.67.1"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.1/emu198x-dragon-aarch64-apple-darwin.tar.gz"
+    sha256 "8129d67cd057ecd1a4f586613d6b1da668bef04d84c4bb46b630106ae06fcaf9"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.0/emu198x-dragon-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "01edfe9e3c3974f15451dd17b6ea534dda2f5bc53e646a1598b7123d61e3fe5c"
+      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.1/emu198x-dragon-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "27c4928eac314fce068922f466c0f1cbe380ec70cada9f4612b741c14887b42a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.0/emu198x-dragon-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8a864fca787d28b9bd4a6de15df05840b1cdad401706ff361bb316b3fd15af19"
+      url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.1/emu198x-dragon-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ea4bea757b8176021d87211e6c5b5faf09885448d3b896781b1ecf75c9c3abf2"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/dragon/releases/download/emu198x-dragon-v0.67.0/emu198x-dragon-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.67.0: https://github.com/emu198x/dragon/releases/tag/emu198x-dragon-v0.67.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xDragon < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-dragon"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-dragon"
     end
     if OS.linux? && Hardware::CPU.arm?
