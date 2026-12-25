@@ -1,33 +1,30 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-      sha256 "cc7bb30dd4d7b5683a9323e69d69f3406c1d3dfcdcfa7689b08df8c2964f685c"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
-      sha256 "9967fe135b9532eef76eb4d6b8783f994258cccfec67b51561bf8194d6b85db4"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+    sha256 "978d56bd38bd26ffa87dd8351bd671ca21aa4c04ab4fbbff099939da13254e03"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2f3e45dbe92e06cc97bfb46c7b0bc5c9ae8979378fbaf8d8d88c92600e1fe4b3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c0560e7debc7514a71fe9e42b209495d7a8e96137b8f3baf3482ad102ede3f11"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "896818ef71a0dd98091eb12f9bdd32db7f9be24ea6d7d31f10ad53e062da872c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d3c07875a7ef0c0c01635864341c0834c43eb69704d98af20affbfb3c11388f4"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-7800-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xAtari7800 < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-atari-7800"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-atari-7800"
     end
     if OS.linux? && Hardware::CPU.arm?
