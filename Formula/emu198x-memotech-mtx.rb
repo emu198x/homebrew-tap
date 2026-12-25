@@ -1,33 +1,30 @@
 class Emu198xMemotechMtx < Formula
   desc "Memotech MTX headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-memotech-mtx-aarch64-apple-darwin.tar.gz"
-      sha256 "9c096c43f9f0b9dd2b97bfefb65552c6915f80bbd2c964bf546253bc8b186e9d"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-memotech-mtx-x86_64-apple-darwin.tar.gz"
-      sha256 "3ae35a34ccc34decd6794cc2f822dc3628eeb5a16a00ebc7058a5904ff178fad"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-memotech-mtx-aarch64-apple-darwin.tar.gz"
+    sha256 "c53508c63658776cf97d297d27d1f339432659e553ab48def5ed7231d533cfac"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-memotech-mtx-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3b22c58d2b35df1b25af9042b522adcacc7786b800e21f78ce68def19351ec6e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-memotech-mtx-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bb5333a9363ad7923ccf5dfe6d9b8729c7b6ba45591b3f0b7a0ec1d794fae968"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-memotech-mtx-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5310ba27da7ddf4a9ee9926849967070037252b53d62eae015612902ee0d9a96"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-memotech-mtx-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bd8f0adf5d474df30486ec32679c241516ae10bb95b37f28142d035cda87a1ed"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-memotech-mtx-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xMemotechMtx < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-memotech-mtx"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-memotech-mtx"
     end
     if OS.linux? && Hardware::CPU.arm?
