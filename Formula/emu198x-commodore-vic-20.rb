@@ -1,33 +1,30 @@
 class Emu198xCommodoreVic20 < Formula
   desc "Commodore VIC-20 headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-commodore-vic-20-aarch64-apple-darwin.tar.gz"
-      sha256 "cf9b0cbb2ce956bfba9d076af0125638a5ce3769544a1c78321021eda002c543"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-commodore-vic-20-x86_64-apple-darwin.tar.gz"
-      sha256 "198b171764fd2bebac52cbf9c0f5c1de135823095f36703e97ff95f5a16e0f23"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-commodore-vic-20-aarch64-apple-darwin.tar.gz"
+    sha256 "2e7105d4ad9983bae22c0196e934ac36d59e57bae768a842fadd395ed48a9236"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-commodore-vic-20-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7ac226e0c554d36822ba130faec91c3c70ce0584a23fc3caf16acfb3d50da19d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-commodore-vic-20-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b4f647f0a60edd02c3a8504e9e5e9a6e1c0d2b8580e45059bf68650c6fc7bd51"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-commodore-vic-20-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ee5deda8f36f07b1dad94efc31d33c8fbe64d2ef36653b058460d7794a810958"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-commodore-vic-20-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "104134287f4115b5bfee8a001eadbd2dce30af91cbe63e8275ae8b6f3727b2b2"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-commodore-vic-20-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xCommodoreVic20 < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-commodore-vic-20"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-commodore-vic-20"
     end
     if OS.linux? && Hardware::CPU.arm?
