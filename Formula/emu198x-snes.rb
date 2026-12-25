@@ -1,33 +1,30 @@
 class Emu198xSnes < Formula
   desc "Super NES / Super Famicom headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-snes-aarch64-apple-darwin.tar.gz"
-      sha256 "fc0ec4d8f0b53edd9b4009eeb187fa752b10f9299189596990e9ee7369123a93"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-snes-x86_64-apple-darwin.tar.gz"
-      sha256 "66ddae3493369e42800e3fd267c599699679f30e5947760eaba44d6bcf1a8b70"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-snes-aarch64-apple-darwin.tar.gz"
+    sha256 "3a2bbcc8ae724048fa45373cf4eb340236241cf4128812d2d7b887ffe579bfe4"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-snes-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f528df417417cc1d82f666b02432b6a895cf0cea8f3f97466bf76ae55a9aa978"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-snes-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4916a9a796130c756559ed577dac792ae657d4376149cffb220e36c9c8f2f772"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-snes-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "85c9edb257f0a00306f1170744eca8b2c36a47ee2d8764da4f7ecb6647734fd4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-snes-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "60c2284583894ceeb814fa855f5d29a9bcb3e477aad583b6dea75391e2c13d46"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-snes-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xSnes < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-snes"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-snes"
     end
     if OS.linux? && Hardware::CPU.arm?
