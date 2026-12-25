@@ -1,33 +1,30 @@
 class Emu198xSinclairZx80 < Formula
   desc "Sinclair ZX80 headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sinclair-zx80-aarch64-apple-darwin.tar.gz"
-      sha256 "d0b1777cf4e0516dca1c8ecda3130267769e82ea309db1fbdeafef164df5f425"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sinclair-zx80-x86_64-apple-darwin.tar.gz"
-      sha256 "65d22bc1cda2f912f17d32eb082548624977983527efdac6497978f6a8251f1f"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sinclair-zx80-aarch64-apple-darwin.tar.gz"
+    sha256 "76bf0823256ceb708378afa7ec28e070e5d21831e207822ae735b5c6a56eb999"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sinclair-zx80-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "138fd8dec001fea91853e9540ff256c71ae8f70bddf85036b83ac63da376ed1d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sinclair-zx80-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1d7a62b9792ea6c03939ade9db3c0152db7e676cbf528d658eb468e0ff596fa4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sinclair-zx80-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "253021b3de10e63af8ed6982900412d50b91bcce8667e69b5a6fefbfe161b6cc"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sinclair-zx80-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a91e6d8858906bf5663ea421c7b58e9368e692614d81ff5969515657b2054ab6"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sinclair-zx80-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xSinclairZx80 < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-sinclair-zx80"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-sinclair-zx80"
     end
     if OS.linux? && Hardware::CPU.arm?
