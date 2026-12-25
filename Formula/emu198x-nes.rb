@@ -1,33 +1,30 @@
 class Emu198xNes < Formula
   desc "Native NES verifier with interactive UI, headless script, and MCP modes"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-nes-aarch64-apple-darwin.tar.gz"
-      sha256 "e744d073841fd162cc68410d2a2c49847f2eeb710ae7d8673cb715b3d1dbef97"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-nes-x86_64-apple-darwin.tar.gz"
-      sha256 "46488114c9f4bf5cc7cff1086acc1c7e3b6eb409e043b5ff74207f37dd517a8e"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-nes-aarch64-apple-darwin.tar.gz"
+    sha256 "4702a3217c2f93101cd0389a2eb62eb1805e41a4edf7e7d6c55acdd578e270c3"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-nes-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "66433bc98632b9648ef1e132da4d18bea892ad59fda28e36876487ebe7e658a9"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-nes-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7cd4026573a7da0d2f0374e74ffe67299d36fa71eaba9e9346a95f6b40d0a1ed"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-nes-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e69651523466abbc935cf81bdeee3bca652e75905e38b29252d86d5eddb3b4d0"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-nes-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "64fc0c2d54ae974884de1bb3733eb8f5c8ddfd7dd042f511ea4f3f29270cc3b1"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-nes-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xNes < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-nes"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-nes"
     end
     if OS.linux? && Hardware::CPU.arm?
