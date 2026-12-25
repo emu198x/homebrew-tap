@@ -1,33 +1,30 @@
 class Emu198xCommodorePet < Formula
   desc "Commodore PET headless runner with shell-backed script + MCP parity — 6502 + 6845 CRTC + 6520 + 6522"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-commodore-pet-aarch64-apple-darwin.tar.gz"
-      sha256 "a0d0afd3fe7f6c03fefa72881e28dccf6126573db189ee97734bfbd1771cefa4"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-commodore-pet-x86_64-apple-darwin.tar.gz"
-      sha256 "c6216f29488e94dd18b2884aa14cdfce2bb264063f1262873a42ad9ef6954b0f"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-commodore-pet-aarch64-apple-darwin.tar.gz"
+    sha256 "e4f1ba0b73be508077b9cd1b44fc4a669ff20c35edbaa1942177335e7a49e87b"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-commodore-pet-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "22eb2ed34113eecdfc8e2a061a0361c171a4649192a8d7d98d488c9e53f9ef4f"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-commodore-pet-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b6353c40461198d415a3c5c0d513b984655da82809596927802f5f943ee1ac79"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-commodore-pet-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d51653ad2945989ac0d21daf14a9914535afc3e6625b5a286f865ca16e7c2465"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-commodore-pet-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8c60e12181f6f88ec7c29307d5ca2a7198277b9923394f292973b258e71d0b77"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-commodore-pet-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xCommodorePet < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-commodore-pet"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-commodore-pet"
     end
     if OS.linux? && Hardware::CPU.arm?
