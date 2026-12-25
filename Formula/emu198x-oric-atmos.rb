@@ -1,19 +1,19 @@
 class Emu198xOricAtmos < Formula
   desc "Oric-1 / Atmos headless runner with shell-backed script + MCP parity — 6502 + ULA + VIA-6522 + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.72.0"
+  version "0.73.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
-    sha256 "888be35932fbb077628348e3db3bff47ca694a7350d28288e451263fa4fc182c"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.73.0/emu198x-oric-atmos-aarch64-apple-darwin.tar.gz"
+    sha256 "2b24d891b18d2877690c8455b748be359a96fba0f735269aad6e266ac2817538"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fcd52b97a99aaed972f48e86565869b6d4d7b7bb3e7aca4e52ee814cf5ea257b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.73.0/emu198x-oric-atmos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cf6488052437f3ba34b0c7ff33b19213b37692e00f80ba8ee8896312652c141d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c14b9cef71ccb2e06bb4eebebccffb1a7949b9fcc467e7d18cf43494e3eda959"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.73.0/emu198x-oric-atmos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8142abbb8f0a37f2b09b385c651b389d848376e83ba48ac21232b3cedfe6f812"
     end
   end
   license "GPL-2.0-or-later"
