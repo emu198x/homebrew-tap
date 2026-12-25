@@ -1,33 +1,30 @@
 class Emu198xMattelAquarius < Formula
   desc "Mattel Aquarius headless runner with shell-backed script + MCP parity — Z80 + memory-mapped char display"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-mattel-aquarius-aarch64-apple-darwin.tar.gz"
-      sha256 "8c6d1efd285d34b54815423941baa7e03823fdfaa6a55cd53e1e4a36dc0f44cd"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-mattel-aquarius-x86_64-apple-darwin.tar.gz"
-      sha256 "17f09e91fbe51973267b56d12ccbbed916e4b43ecd7730be5574c752d8ab9ab5"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-mattel-aquarius-aarch64-apple-darwin.tar.gz"
+    sha256 "0ca487aca7e5d47cf9c7438dd5b990ebc0425f0d95d2bb5e08d6ff8425688e89"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-mattel-aquarius-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3b24635b1e0fe6519733bcf1369eacc93009c4b767eabec65e2d40007eecf94c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-mattel-aquarius-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "071378a654d6f0c368002ad21716052867a417e50ebe1a659dd3813f29e23cc1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-mattel-aquarius-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7e0b4585b9febc2541ab49293424d59116098eaa6e0ccf9bc7c97d37709cdcf4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-mattel-aquarius-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6a219efdf944bee3dd74c06be9f060a7e88fbfa9845c813239fba5a286bf343a"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-mattel-aquarius-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xMattelAquarius < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-mattel-aquarius"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-mattel-aquarius"
     end
     if OS.linux? && Hardware::CPU.arm?
