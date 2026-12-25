@@ -1,33 +1,30 @@
 class Emu198xSegaMasterSystem < Formula
   desc "Sega Master System headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-master-system-aarch64-apple-darwin.tar.gz"
-      sha256 "10c6352b16885366628540e7807b39f4918f4bcebf647c0e924200b903699423"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-master-system-x86_64-apple-darwin.tar.gz"
-      sha256 "d462616c3ace587178ddb550015cb9d1ba433088ecf9de5f3898cac30960ba5f"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sega-master-system-aarch64-apple-darwin.tar.gz"
+    sha256 "b26fc9b9928bc5aaceca2c4dd8878f575f42ce290351b9715e87e33b60c27bdf"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-master-system-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8b8378213f5670ce91044ae61018cd7418d9392bdcce599f6290a1ac77d9cb22"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sega-master-system-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7c63ee6dec3d84aa3da339bc7ff4b54142e819d1467a270da8c82bab75d21224"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-master-system-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cea69621e9f330f0dd4e628485e0cf13f13e2ecb237707d8c04577c4ce39970c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sega-master-system-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f8fccc35d1ec43330978680320c28d37473a1f57449a5b38b51eb3241923e340"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-master-system-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xSegaMasterSystem < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-sega-master-system"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-sega-master-system"
     end
     if OS.linux? && Hardware::CPU.arm?
