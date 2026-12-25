@@ -1,33 +1,30 @@
 class Emu198xAcornElectron < Formula
   desc "Acorn Electron headless runner with shell-backed script + MCP parity — 6502A + custom ULA"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-acorn-electron-aarch64-apple-darwin.tar.gz"
-      sha256 "2e44777182ce8e783ce6b8b56b7e253293a9ba9aac97280c675c196ab87609c9"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-acorn-electron-x86_64-apple-darwin.tar.gz"
-      sha256 "419debc4561e073c19ce021c3495488b83dfb433667f7f792699d66d7a97f3fa"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-acorn-electron-aarch64-apple-darwin.tar.gz"
+    sha256 "2e575b6a4580f460e637e54a595c93e0f09ec33c46be060adb08fb86bd303e40"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-acorn-electron-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "82f8bba886a884532b672b8c7ef459181c50d38e6aacdb5f38504f14ae2ea636"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-acorn-electron-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b9c169f1e9087c96ee00d965ae9d8289e30317047bbac7f79d032d4ccbed2b82"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-acorn-electron-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ecbf6612e58297e82ea09096e7a8cdce22ec3e773028e861cb84d661c7bf7f5c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-acorn-electron-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8d3d8ba52fa93624abf0570cfc249833bbb85a5493a653c574206dab65f54b25"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-acorn-electron-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xAcornElectron < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-acorn-electron"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-acorn-electron"
     end
     if OS.linux? && Hardware::CPU.arm?
