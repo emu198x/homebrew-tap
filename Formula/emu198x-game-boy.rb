@@ -1,33 +1,30 @@
 class Emu198xGameBoy < Formula
   desc "Native Game Boy verifier with interactive UI, headless script, and MCP modes"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-game-boy-aarch64-apple-darwin.tar.gz"
-      sha256 "f3993cbe768fcba0fe369dc51a6656a75fb6e22ad7b9a1a447bb6624f62228ff"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-game-boy-x86_64-apple-darwin.tar.gz"
-      sha256 "9a638058f2ee816283e77897416c8cedfb41230c240fdda074ed415c5bf1ecae"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-game-boy-aarch64-apple-darwin.tar.gz"
+    sha256 "922687421da7d8f1d8b1929a11c67dd2b39a34ad4dbea2c8ba519db473737832"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-game-boy-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "eca66a5560259ac870f7322eb0293cf655413c311d0a7af629374a28b0a55da8"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-game-boy-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cfe31a17397923f62fb06d6b164b890f36cb9bb634dbc6b2874c410b4084c44b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-game-boy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3883f6c24df33516b1be167a1b0efc92ba37d1d06a5ab43126aa4691ab38075b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-game-boy-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "abd0cdfdcd9f13b4d09c2631926174d06b3ffc651b8d26903640a4d8b26585d7"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-game-boy-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xGameBoy < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-game-boy"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-game-boy"
     end
     if OS.linux? && Hardware::CPU.arm?
