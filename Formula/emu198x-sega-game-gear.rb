@@ -1,33 +1,30 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-      sha256 "4219e1690c9674020ddb9fc2a905bdaf937f1291367104b708bd28676d97625c"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
-      sha256 "c67bd037c2ebd9bd3e645303b7201ad0396bb0f38f46dd173911b3e5f5018150"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+    sha256 "60aca575eaa36b528409865bc0b8cec00043739a80ca166a50bc3dcd0b5bdb0f"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d4a08360283716ffaf93b9344e5fd3502cbeeaee7c54d3685745d5304c44755c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2e849504b877e5b28a2e3953fbff2b74bc36e16de91014969b5c48a895248a87"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c1740215e3cd834de11817e1981187c8399944662fc9d5a8c0a79bfb7434ca25"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3f56a448648bac2ac86e9ec4194e00cc116f8c77f57540088b57f542d4a26279"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-game-gear-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xSegaGameGear < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-sega-game-gear"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-sega-game-gear"
     end
     if OS.linux? && Hardware::CPU.arm?
