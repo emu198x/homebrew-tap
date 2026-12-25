@@ -1,33 +1,30 @@
 class Emu198xSegaMegaDrive < Formula
   desc "Sega Mega Drive / Genesis headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-mega-drive-aarch64-apple-darwin.tar.gz"
-      sha256 "2deb71e615d261c28b6167360df74c2a6a0a67a2f2ecc194619bb85a06966c9d"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-mega-drive-x86_64-apple-darwin.tar.gz"
-      sha256 "647a33ab1875e3f675e61096c466424a785876c5259a2f033523674bdc4f423a"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sega-mega-drive-aarch64-apple-darwin.tar.gz"
+    sha256 "fc572029fd15e6a5be79163356511a21ae2ca1852c35e71941ed665591a32d53"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-mega-drive-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "704def46b6427b5289c7cc6d21b0149d058f4dc3258a42643277cb209b14bdc3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sega-mega-drive-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3654ae4ac4e9c8e503c74b2a0125f3f6cd6f840344e59895f50e67e0f8a9bae3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-mega-drive-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7e8a1e6b375a2b0c6598dca1f3ca69048a290072c5620bf7a03856a24f4ba0f0"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sega-mega-drive-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f5e2573efbdee3908efdefa4a37dc9c2b701102281f7cf3da69b55c442674928"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sega-mega-drive-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xSegaMegaDrive < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-sega-mega-drive"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-sega-mega-drive"
     end
     if OS.linux? && Hardware::CPU.arm?
