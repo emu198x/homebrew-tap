@@ -1,33 +1,30 @@
 class Emu198xColecovision < Formula
   desc "ColecoVision headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + SN76489AN"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-colecovision-aarch64-apple-darwin.tar.gz"
-      sha256 "04af6f9a57f37d8e26a14df213536d0d717dadde80f9ea4f0045df6c8a5c108f"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-colecovision-x86_64-apple-darwin.tar.gz"
-      sha256 "42f76e97f47734cca03ee61f7c6e681ea25cb2c09bbe8f66cb6fc5daa7750d54"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-colecovision-aarch64-apple-darwin.tar.gz"
+    sha256 "a80a1796c519517816d88c379010f76597f1c19808b7ecbd6cd40b0dac9924f2"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-colecovision-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1c28794af322edc61cb851919f96e1baba537da83549c69b820b1620b2f7952e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-colecovision-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "618945813fbdbbfbe1b82f5125af2b6ec167fb7aaa6d9626fc70f1faa77e3fd2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-colecovision-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a5c4f3ef154670dd6c51dfb42c01d9f1ab129c8c8cef95a49d602a23fb5a279c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-colecovision-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ab4bd1d987d398389d3da8993b6f47aac22836d25deb6ea12648cc37eef99757"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-colecovision-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xColecovision < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-colecovision"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-colecovision"
     end
     if OS.linux? && Hardware::CPU.arm?
