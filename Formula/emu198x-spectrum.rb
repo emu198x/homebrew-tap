@@ -1,33 +1,30 @@
 class Emu198xSpectrum < Formula
   desc "Sinclair ZX Spectrum emulator with native UI, scripts and MCP"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-spectrum-aarch64-apple-darwin.tar.gz"
-      sha256 "b52b0279533b9e8861dd92bbebe0b5f968054f701447d81d527525b103388eeb"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-spectrum-x86_64-apple-darwin.tar.gz"
-      sha256 "cad93d4773d48bc5ba0ccdd6d9b555f2f500a197d5760ad04aae514beb7955c6"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-spectrum-aarch64-apple-darwin.tar.gz"
+    sha256 "e264ca5d7406689ea799b36a77011ccd5d22ba644d9fcfe35c8c0d577941811a"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-spectrum-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "22f8d14c8409987c41d43b4d2696fd95635ebf72e5142932206911acde92573a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-spectrum-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0601db7c2064b0021e01fc8c9e787c5193e1f9c6b5d2d3b7103b625fb2361f3e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-spectrum-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "42fc21b253e44f1b1873b174851a501099221734b7af8def3220caf51d2ceb05"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-spectrum-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "da38ba0e582d891941d702d318fa4190aa0615726fa62f97b7da1afcafb0216b"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-spectrum-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xSpectrum < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-spectrum"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-spectrum"
     end
     if OS.linux? && Hardware::CPU.arm?
