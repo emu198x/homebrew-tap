@@ -1,33 +1,30 @@
 class Emu198xSordM5 < Formula
   desc "Sord M5 headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + SN76489A"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sord-m5-aarch64-apple-darwin.tar.gz"
-      sha256 "11a32079cb7d04c87ae45d9247f0e72e75fc20ddb4fd0b30f291bb3e03d26f80"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sord-m5-x86_64-apple-darwin.tar.gz"
-      sha256 "7e4dd111e9f193527ac91101fccce9a0d5eb55420754d5aa20f463aa21866d29"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sord-m5-aarch64-apple-darwin.tar.gz"
+    sha256 "35d6a029c581f7335dbb1345ecf45acb9720b0a903e863218d37bba535f85c38"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sord-m5-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cdb99dd04f2c8181b65294a1cfb173268f6fa1035bc66000c646170f74efd178"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sord-m5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6d76366114a07f3c4bf3250a2e5f5d89b365455f47c0454f97eaafb7860542d6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sord-m5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3c8513c0af061726b7cfea5c20dcf4fc977d7a3a724c7bddf6deaa2c46e00693"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-sord-m5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bddfdc8617dbba9c8f792b98ca03c78b54d40d5d943e64d0e91674d6ffe22635"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-sord-m5-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xSordM5 < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-sord-m5"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-sord-m5"
     end
     if OS.linux? && Hardware::CPU.arm?
