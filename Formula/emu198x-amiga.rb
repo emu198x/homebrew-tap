@@ -1,33 +1,30 @@
 class Emu198xAmiga < Formula
   desc "Native Amiga verifier with interactive UI, headless script, and MCP debugging modes"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-amiga-aarch64-apple-darwin.tar.gz"
-      sha256 "329fc7634fb9706085d30c321968fc0db2821fb58c83deb8d719dc2a5823f113"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-amiga-x86_64-apple-darwin.tar.gz"
-      sha256 "46c71445dada004a3c5be76809413a432e551de20a3884b7fc2140b6c09d7635"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-amiga-aarch64-apple-darwin.tar.gz"
+    sha256 "78568f2caf5b59a046f451f231f9c922fcd01a92777d30e9854fb027d37477b0"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-amiga-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "739c6060d89e47a6981c1a93822527713004d28e2f5568593b38e24e8e710f21"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-amiga-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "007a8fa5b293dd0c0b19ff4258787d7258e675852650748e33935b4d3dd88dcc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-amiga-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ab8f0afc616d07f9cf34dc058ce7a387af391317ed5a71ff5671a61678907a0c"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-amiga-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "571d6076fcffe106f10b65fe5e50529ee22317aa6ab09e1b74398e0110ff77de"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-amiga-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xAmiga < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-amiga"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-amiga"
     end
     if OS.linux? && Hardware::CPU.arm?
