@@ -1,33 +1,30 @@
 class Emu198xC64 < Formula
   desc "Native Commodore 64 verifier with interactive UI, headless script, and MCP modes"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-c64-aarch64-apple-darwin.tar.gz"
-      sha256 "24a2106ecc11c28645e02e6ef37e30e2c6abad2ef36cd0db6e721b6047651bdb"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-c64-x86_64-apple-darwin.tar.gz"
-      sha256 "326185b9a6c1485b1c1b7b3f84e2f55c9c477812d1aae1fd232e3c9c1503a122"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-c64-aarch64-apple-darwin.tar.gz"
+    sha256 "8b91e8559f878b632deb5798624302994e3a6520928b39a39c4a96b33dfddb31"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-c64-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4d96ec715823d3ebe782b07aa1207a4e7f9f3ba2564242decde228246dd17680"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-c64-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "54057d950e32c7071e2f92b41a863715d4f186b6a83a1bb07c96dc349ac9ca0e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-c64-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "481802f60124c64aa04b73bac1e518a338c18813d8c65619794217e1af60ddb9"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-c64-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9eff1a9d872d66a311cf3d11e64a16d6c4e9d6c34ae570ba1951f17dba2640f9"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-c64-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xC64 < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-c64"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-c64"
     end
     if OS.linux? && Hardware::CPU.arm?
