@@ -1,33 +1,30 @@
 class Emu198xMsx < Formula
   desc "MSX1 headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + AY-3-8910 + 8255 PPI"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-msx-aarch64-apple-darwin.tar.gz"
-      sha256 "cec7637f30e58570d7ff420f366177af84f4b67b5417d78b9bbe80b751c81e6e"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-msx-x86_64-apple-darwin.tar.gz"
-      sha256 "4b001bb2c5f8b984353b2a637b527ec88ab8833d2855fd134e6efce191bfa21d"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-msx-aarch64-apple-darwin.tar.gz"
+    sha256 "953bce1a8e20d42d7e9d5954818650a7f398d4073e45999126b58571337547d1"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-msx-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "68a9627b4e93d2c0e630996130d5afbe2ff8be545c9ec60da246af452cedaab3"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-msx-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4ad63a607c6c6406b8d321b80ce0ea2941bdf5e45260c271065b9ecb3030db94"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-msx-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "45d9cb82468db0c007c40d2fab2ccc1457b27664447c3b5d1cadd18cea8d6898"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-msx-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b62badfa733446be75c9f3629c65cc4bb6b462709fa8188c607443f82a662de2"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-msx-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xMsx < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-msx"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-msx"
     end
     if OS.linux? && Hardware::CPU.arm?
