@@ -1,33 +1,30 @@
 class Emu198xSnkNeoGeo < Formula
   desc "SNK Neo Geo AES headless runner with shell-backed script + MCP parity — 68000 + Z80 + LSPC2 + YM2610"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-snk-neo-geo-aarch64-apple-darwin.tar.gz"
-      sha256 "f5ead00fce3b139f3a3c4392f65027b506443075c45d9e9d4e69e139eb7a08a5"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-snk-neo-geo-x86_64-apple-darwin.tar.gz"
-      sha256 "357a6a2fcb9dce7fe3bb83140550b9c0609cc9ddc650027c41434e6be5ee4893"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-snk-neo-geo-aarch64-apple-darwin.tar.gz"
+    sha256 "71dcd8eda022de097a1c082ff80796de6915cfeb9c9952d99b5db84be9150fd1"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-snk-neo-geo-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f425716699aaa8bf42c67323b3d51a8de0e8423302e093ce69d6462b37d54e99"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-snk-neo-geo-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "efe9387c71d765bddc02c25bdd0030d404fd6bb1ea5e9bc8e50a52e0a9e52ce8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-snk-neo-geo-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2406108ac741fe269d5d37e69e2e28df02b1582ec5ef3336922e7e983af91d57"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-snk-neo-geo-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4eb1e0e1fa408c6c0a1e4ef92d24f9ff385d61b828af6569680f620e3fad6464"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-snk-neo-geo-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xSnkNeoGeo < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-snk-neo-geo"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-snk-neo-geo"
     end
     if OS.linux? && Hardware::CPU.arm?
