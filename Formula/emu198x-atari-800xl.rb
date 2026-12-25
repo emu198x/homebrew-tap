@@ -1,33 +1,30 @@
 class Emu198xAtari800xl < Formula
   desc "Atari 800XL headless runner with shell-backed script + MCP parity — 6502C Sally + ANTIC + GTIA + POKEY + PIA-6520"
   homepage "https://emu198x.github.io/"
-  version "0.71.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-800xl-aarch64-apple-darwin.tar.gz"
-      sha256 "48740218b96837111e5b76a6dbffde39a1f4b03757a676f13e368adb11f14641"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-800xl-x86_64-apple-darwin.tar.gz"
-      sha256 "ced9fc4a2c20db0d558f3937072a2d7b2253557a9507f2031ece3648a6a7b838"
-    end
+  version "0.72.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-atari-800xl-aarch64-apple-darwin.tar.gz"
+    sha256 "30c14816bb7f4c31a323f8296bece3e960d1891550770938df01df3856e23654"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-800xl-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1afb6234a0dbee41e193c5347564baa21d0fc21053130560f262f4fe23d33f3d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-atari-800xl-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a1b07569bdb9a78253e6916757cb6d5f94263cd2903b6df8ae05e1c9170009a2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-800xl-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5ca393bc8f026df4f3d0c666e0053a88fe06374b3b0688460ac6b506d568477b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.72.0/emu198x-atari-800xl-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3d246d8a8437700366eedb0ff9bfe9b1b3113095c7feeea7d706816b24184f81"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/emu198x/emu198x/releases/download/v0.71.0/emu198x-atari-800xl-x86_64-apple-darwin.tar.gz"
+    disable! date: "2026-12-24", because: "no longer supports Intel Macs. The last version that does is 0.71.0: https://github.com/emu198x/emu198x/releases/tag/v0.71.0"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Emu198xAtari800xl < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "emu198x-atari-800xl"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "emu198x-atari-800xl"
     end
     if OS.linux? && Hardware::CPU.arm?
