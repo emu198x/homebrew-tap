@@ -1,19 +1,19 @@
 class Emu198xMattelAquarius < Formula
   desc "Mattel Aquarius headless runner with shell-backed script + MCP parity — Z80 + memory-mapped char display"
   homepage "https://emu198x.github.io/"
-  version "0.74.0"
+  version "0.75.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.74.0/emu198x-mattel-aquarius-aarch64-apple-darwin.tar.gz"
-    sha256 "fa7bb983cc5d1b25b5ecd058097923e7158e5ca128d297d618e630c81ec78213"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.75.0/emu198x-mattel-aquarius-aarch64-apple-darwin.tar.gz"
+    sha256 "e0c32971f4c3b3d6da02edb9d7d832df92cd4a197c570a33d87409a481652526"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.74.0/emu198x-mattel-aquarius-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "39f9e0845f7112486dd08d3337704dcd94ddd2b5d9c857b6f48adb3215e4e766"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.75.0/emu198x-mattel-aquarius-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "907b80289cdf83a8e8a5b55a0da7a0b26f7496f96e50722359a8b3bc4974a96c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.74.0/emu198x-mattel-aquarius-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b373941b43283da54344c10d10b34645e3aa9bbb489cdd0ca68e3c526f8e7bd2"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.75.0/emu198x-mattel-aquarius-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "61f1ec0f73aac06b6ae224e626b476c1d3119bd05ffc94afebf70054c0173d06"
     end
   end
   license "GPL-2.0-or-later"
