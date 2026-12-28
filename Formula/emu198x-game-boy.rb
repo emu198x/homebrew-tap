@@ -1,19 +1,19 @@
 class Emu198xGameBoy < Formula
   desc "Native Game Boy verifier with interactive UI, headless script, and MCP modes"
   homepage "https://emu198x.github.io/"
-  version "0.74.0"
+  version "0.75.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.74.0/emu198x-game-boy-aarch64-apple-darwin.tar.gz"
-    sha256 "e77907a13963531523bf244c91cbe3ddf1636bd99baaed9c8420732ad88cc330"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.75.0/emu198x-game-boy-aarch64-apple-darwin.tar.gz"
+    sha256 "5f26bdb0cc55fc7c74d7678bcfc67725d3c58bd43d6f9eebf6765837ee511b86"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.74.0/emu198x-game-boy-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c266eebba4cd02c49314130b082c241e4ec7835031351dde492441bb0c81beaa"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.75.0/emu198x-game-boy-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fa4c7462686ddef4e12ce45d21daec24023deb48abd3e448c3e9d1f2e58e13de"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.74.0/emu198x-game-boy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a4a7fba6baf2cbd4f87e418cdf423f3cb7e8eca18dd4e1e765ac76493b699796"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.75.0/emu198x-game-boy-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "954b4970c6c7c4b03737ebf778dbe84e29927b4fbd8ecebb56b970883681bddb"
     end
   end
   license "GPL-2.0-or-later"
