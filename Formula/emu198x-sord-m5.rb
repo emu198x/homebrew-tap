@@ -1,19 +1,19 @@
 class Emu198xSordM5 < Formula
   desc "Sord M5 headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + SN76489A"
   homepage "https://emu198x.github.io/"
-  version "0.73.0"
+  version "0.74.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.73.0/emu198x-sord-m5-aarch64-apple-darwin.tar.gz"
-    sha256 "e017f0c73d040e548f6239efa7a7e60df279e79da51205733e3520b50dde57de"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.74.0/emu198x-sord-m5-aarch64-apple-darwin.tar.gz"
+    sha256 "499aaeddb3aeb401f68f214353bdd4c27d38ea1be6bf9727087cc120edf31a2e"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.73.0/emu198x-sord-m5-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e7f1abce690299cc1d0c0f30996466bb0d3514ae05e0a7c2f8ebf7bc4a402f1b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.74.0/emu198x-sord-m5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cc4b74e3a3161261bde6d308eeb7e08014e7c4381de5423f50d237800c902a46"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.73.0/emu198x-sord-m5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c714e971a7d950d934231135efe35d140bca790dacd389d44a1e592501af4360"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.74.0/emu198x-sord-m5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "94407445b12309b73a3d058eab43a0f8f1076e32bad42270778335721b913ce8"
     end
   end
   license "GPL-2.0-or-later"
