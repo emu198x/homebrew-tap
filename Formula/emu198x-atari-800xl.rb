@@ -1,19 +1,19 @@
 class Emu198xAtari800xl < Formula
   desc "Atari 800XL headless runner with shell-backed script + MCP parity — 6502C Sally + ANTIC + GTIA + POKEY + PIA-6520"
   homepage "https://emu198x.github.io/"
-  version "0.75.2"
+  version "0.75.3"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.75.2/emu198x-atari-800xl-aarch64-apple-darwin.tar.gz"
-    sha256 "49d8f993ce0f491aa2a28fa5473423f054be4b399b8af79cfe4cd0a4f9d1e45d"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.75.3/emu198x-atari-800xl-aarch64-apple-darwin.tar.gz"
+    sha256 "17ca5773e3486784bf334294232d6db8530014f573b4501166cb4f811494283c"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.75.2/emu198x-atari-800xl-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ebb744e1cf49c68b963a21096bdc2f6e7618dc94000b3e75db56d44355238403"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.75.3/emu198x-atari-800xl-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "68977ac9648628e8fdc02cb912318ef012b7d0e530a8d67b6f0188acca727f1c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.75.2/emu198x-atari-800xl-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3f46b46ecbbb32ba12fc66cdd62546be31894c2bddde3f324d408dd8cdb63100"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.75.3/emu198x-atari-800xl-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4aaadd138382fca34358eb82905509bc9bd1fc946c2e6d045aa1866015a0aa43"
     end
   end
   license "GPL-2.0-or-later"
