@@ -1,19 +1,19 @@
 class Emu198xCommodoreVic20 < Formula
   desc "Commodore VIC-20 headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.75.0"
+  version "0.75.1"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.75.0/emu198x-commodore-vic-20-aarch64-apple-darwin.tar.gz"
-    sha256 "72ca818cf5894e5a3067f11d9c7c4a16ebb81bfa78e047ea04fd817aeebc93c0"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.75.1/emu198x-commodore-vic-20-aarch64-apple-darwin.tar.gz"
+    sha256 "7ce9e3c81f063ca8bb87ecc9d75bd90afeae14a1dccca67bcb187e37ac4c7222"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.75.0/emu198x-commodore-vic-20-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ea5eef530563ab30a71c07b455e5938aa14d7c83773f54b9846d87bfbaa5cae7"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.75.1/emu198x-commodore-vic-20-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "750da2856c7042d8ce03a602dec036f551edba04736b6e21ea78ac32359188ce"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.75.0/emu198x-commodore-vic-20-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a87cd56a863e0e7acb0bf2d365ce7cedd7c8bb209b3339825bec97a714b61252"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.75.1/emu198x-commodore-vic-20-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b46958d5db49529de03c6a8f8f5e77af823d9ae9eccc05bde5722f5a63856250"
     end
   end
   license "GPL-2.0-or-later"
