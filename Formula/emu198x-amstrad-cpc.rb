@@ -1,19 +1,19 @@
 class Emu198xAmstradCpc < Formula
   desc "Amstrad CPC464 runner with shell-backed UI, script and MCP parity — Z80 + Gate Array + HD6845S + AY-3-8912"
   homepage "https://emu198x.github.io/"
-  version "0.63.1"
+  version "0.63.2"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.1/emu198x-amstrad-cpc-aarch64-apple-darwin.tar.gz"
-    sha256 "1f170dfd3d7630002a2c4351d3fe37326bb1d231bdfc04b33ab3cd1dc231aa2c"
+    url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.2/emu198x-amstrad-cpc-aarch64-apple-darwin.tar.gz"
+    sha256 "0dee4fca9b6173f8cdb38895aefc0caf279a5661e9c93dd3f2371bedef1ed798"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.1/emu198x-amstrad-cpc-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b472ed4f6632676e44287fd4228eb992e8098b6b56c5012cfd46fc3278447261"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.2/emu198x-amstrad-cpc-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ca45a92a4053957ac71439a14616cbd64ce81d358cd0afa03d8df1f93d8cf1f0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.1/emu198x-amstrad-cpc-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d74234105745fedee607cc37ba61b26051a9a7c5924ee74e5c286e86b91f0d8b"
+      url "https://github.com/emu198x/amstrad-cpc/releases/download/emu198x-amstrad-cpc-v0.63.2/emu198x-amstrad-cpc-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b37da114f56351fafab13aabf525e96b859a00523fdc114f8f420a1e8c1b5d3f"
     end
   end
   license "GPL-2.0-or-later"
