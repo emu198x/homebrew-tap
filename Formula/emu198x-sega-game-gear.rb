@@ -1,19 +1,19 @@
 class Emu198xSegaGameGear < Formula
   desc "Sega Game Gear headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.75.4"
+  version "0.76.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.75.4/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
-    sha256 "78ea8866f18f51ed9e264461a75c0fe5c2caec452bc804ed382f7f9b16558829"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.76.0/emu198x-sega-game-gear-aarch64-apple-darwin.tar.gz"
+    sha256 "5b83027914fa5c8626ec7f40495a9aedac864daa3c1e88b5dfeb1354a0fa9b1f"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.75.4/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "969e66fb6479387c8f380958096a107f7dec48ae7dd097a660d5074a531e71c0"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.76.0/emu198x-sega-game-gear-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c4a492449ff75ccc3915fd232bd64d5bd729444fabeb32410beeb029db002e8c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.75.4/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a324d61b0be590e997764b35ca787df8add3b6cdb1a2ddfafeb670ea0b94b946"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.76.0/emu198x-sega-game-gear-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fc565f3ca9364bd3899b327e19be135bd6c82417142daf71b47faf9521b0cceb"
     end
   end
   license "GPL-2.0-or-later"
