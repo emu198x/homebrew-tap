@@ -1,19 +1,19 @@
 class Emu198xColecovision < Formula
   desc "ColecoVision headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + SN76489AN"
   homepage "https://emu198x.github.io/"
-  version "0.75.1"
+  version "0.75.2"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.75.1/emu198x-colecovision-aarch64-apple-darwin.tar.gz"
-    sha256 "81cb902fc65bdb0bc0a72b5f26e2830c93833d8a5a4fbe16ce0048ba1a8a4c0e"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.75.2/emu198x-colecovision-aarch64-apple-darwin.tar.gz"
+    sha256 "104a0e791e9d616ba316ba97b818761e6f030af936edc68d91c37e88a799a796"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.75.1/emu198x-colecovision-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2b0c5086875ac205d8564f35fc7b26ecf3580e66ff9a44321d5a31f29050bbf4"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.75.2/emu198x-colecovision-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "866d8e59e91ee1ed0bed50ea0ad6ce87d4eeac12a249f3da6d100f265d411eca"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.75.1/emu198x-colecovision-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "26281fee0c324f149122176d382576cfefccd2aa84aa2de30772746b02f10425"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.75.2/emu198x-colecovision-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ee5cbbad810bc240fb073008f76bbcca7e840fc50278b2a9bf1b7c951e6b00a5"
     end
   end
   license "GPL-2.0-or-later"
