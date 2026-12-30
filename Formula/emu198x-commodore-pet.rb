@@ -1,19 +1,19 @@
 class Emu198xCommodorePet < Formula
   desc "Commodore PET headless runner with shell-backed script + MCP parity — 6502 + 6845 CRTC + 6520 + 6522"
   homepage "https://emu198x.github.io/"
-  version "0.76.3"
+  version "0.76.4"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.76.3/emu198x-commodore-pet-aarch64-apple-darwin.tar.gz"
-    sha256 "4b90ce0d2f329c768e26db41deb4fd75d3295fd03772f4a0204e185a5aa883a3"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.76.4/emu198x-commodore-pet-aarch64-apple-darwin.tar.gz"
+    sha256 "c5a030b9db63cd0d0bee5449934a59fb2974b111a1bc2e24db5391fe65140893"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.76.3/emu198x-commodore-pet-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8960bdc133b410fb1cb9e0aec84b3498d38315391b2edc6df141ea144ff5f3ac"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.76.4/emu198x-commodore-pet-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1f62b7e11b1d8c277ce21aaeb9ffdc33216e17c27fda566f1315616289b564ce"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.76.3/emu198x-commodore-pet-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "abda9c8bc4c901b348190738ff737b9d6e56000ad0a3a8f3437edec44a347711"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.76.4/emu198x-commodore-pet-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8547961aa8bdc36df0d6b782ff344f284ccce25c45f0e4e0797984bf294e3fa0"
     end
   end
   license "GPL-2.0-or-later"
