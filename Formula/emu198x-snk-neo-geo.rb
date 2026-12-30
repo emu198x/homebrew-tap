@@ -1,19 +1,19 @@
 class Emu198xSnkNeoGeo < Formula
   desc "SNK Neo Geo AES headless runner with shell-backed script + MCP parity — 68000 + Z80 + LSPC2 + YM2610"
   homepage "https://emu198x.github.io/"
-  version "0.76.2"
+  version "0.76.3"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.76.2/emu198x-snk-neo-geo-aarch64-apple-darwin.tar.gz"
-    sha256 "5127077bc9b1cc3dd18fce3ff994c87c3376863e9c19a8b20965ac0538995214"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.76.3/emu198x-snk-neo-geo-aarch64-apple-darwin.tar.gz"
+    sha256 "6ae9706b9d9b7090a835bc672daf754cb4d488cc397a7284aab1e905327d5ecc"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.76.2/emu198x-snk-neo-geo-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d0513a08783ad1f231102958394c90ae63e96e166c9345b21112305960707afb"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.76.3/emu198x-snk-neo-geo-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "48e6acad53901a916f0d1c355dd8d4b83ef379aabf14a6bb27988f73226e6331"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.76.2/emu198x-snk-neo-geo-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0134190fbc3a35852a9b54f7f33d439f953e5dfcd32a72c83b658e48bdec377b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.76.3/emu198x-snk-neo-geo-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a82dd6d6ac64d80d3e7b9a7b203f8193358d999767be1b42fdc1e8c0473cadd0"
     end
   end
   license "GPL-2.0-or-later"
