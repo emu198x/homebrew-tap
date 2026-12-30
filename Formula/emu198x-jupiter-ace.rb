@@ -1,19 +1,19 @@
 class Emu198xJupiterAce < Formula
   desc "Jupiter Ace headless runner with shell-backed script + MCP parity — Z80A + 8 KB Forth ROM"
   homepage "https://emu198x.github.io/"
-  version "0.76.6"
+  version "0.77.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.76.6/emu198x-jupiter-ace-aarch64-apple-darwin.tar.gz"
-    sha256 "388bd6b50b34a531afd2ef21bbf6d163f081028956c052402747880a90cdbbdc"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.77.0/emu198x-jupiter-ace-aarch64-apple-darwin.tar.gz"
+    sha256 "ecd09e6e84890be8edfcab06d088205568060a2edea786984f5a5cb58987d553"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.76.6/emu198x-jupiter-ace-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c58adbd04bdf709e90a7762383214052a71b9a5eb212c9589e9d6db7b45498f8"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.77.0/emu198x-jupiter-ace-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b30e9806fc88487b027377e8df8dbdefac0d1d603fde54009f419b2f495f3cb3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.76.6/emu198x-jupiter-ace-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ae81ff6afefa0543c22932ed3b084d71130bb9ccccd497df8ef91591d84a2a79"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.77.0/emu198x-jupiter-ace-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "49ee31f59efd50688b21fd1247cea39bfdd2e6c6594a1bad9699c0c7482ecb6f"
     end
   end
   license "GPL-2.0-or-later"
