@@ -1,19 +1,19 @@
 class Emu198xMemotechMtx < Formula
   desc "Memotech MTX headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.78.0"
+  version "0.79.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.78.0/emu198x-memotech-mtx-aarch64-apple-darwin.tar.gz"
-    sha256 "b75da3e7f69767185d0caa02d02f9c8ea19a515c356c01c23ff390f4a225c2ae"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.79.0/emu198x-memotech-mtx-aarch64-apple-darwin.tar.gz"
+    sha256 "4617972a82c3ecee391458ba0dc973560c3139707efa695d7c4a949dffbf2e26"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.78.0/emu198x-memotech-mtx-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "19d0110dcdecf034e94758b4a89eaae20def36ab6ce1cbf73711d12c7dcf8416"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.79.0/emu198x-memotech-mtx-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "779acd1fd508301feb79fa9758ff506abc5dbb00574496d850bbf62a069c1490"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.78.0/emu198x-memotech-mtx-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9457c8920648d97c1f2745d2b66451df28963e505e419bd2bc50a81b4975c7a7"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.79.0/emu198x-memotech-mtx-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e32a0c51ffdf938d13002bf305ef353e7d820dcebdb9d826bdb45659222f1b5f"
     end
   end
   license "GPL-2.0-or-later"
