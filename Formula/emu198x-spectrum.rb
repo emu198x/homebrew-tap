@@ -1,19 +1,19 @@
 class Emu198xSpectrum < Formula
   desc "Sinclair ZX Spectrum emulator with native UI, scripts and MCP"
   homepage "https://emu198x.github.io/"
-  version "0.77.3"
+  version "0.78.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.77.3/emu198x-spectrum-aarch64-apple-darwin.tar.gz"
-    sha256 "82e35b33b329c9726659d33548e7f0acf626bc4a9e43911036d6abb6a73adc6c"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.78.0/emu198x-spectrum-aarch64-apple-darwin.tar.gz"
+    sha256 "bba9c8dc1d5e611c19dad5910aa9a52b543dcafccc99e8fad1e59e895e524764"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.77.3/emu198x-spectrum-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a2b486efd5a44b22119e952bc6f60a55049b3b1e97fbe0e946829e84c8d870b7"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.78.0/emu198x-spectrum-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f07e06b890a98dcfb452a6dc724e5b5305508e3cf682edd356e0db9d08297f84"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.77.3/emu198x-spectrum-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bf3447e223a2dbd19a28b937204ecbc079d8ddac3de7339e5b500526171b6d0b"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.78.0/emu198x-spectrum-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d3c44f75a2ac0e7b809002f7a09130297c6717e16504bdd13d3c420f501fcabf"
     end
   end
   license "GPL-2.0-or-later"
