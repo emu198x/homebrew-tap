@@ -1,19 +1,19 @@
 class Emu198xAcornAtom < Formula
   desc "Acorn Atom headless runner with shell-backed script + MCP parity — 6502 + 24 KB combined ROM"
   homepage "https://emu198x.github.io/"
-  version "0.78.0"
+  version "0.79.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.78.0/emu198x-acorn-atom-aarch64-apple-darwin.tar.gz"
-    sha256 "f6c4201835f3eaa8203047675e7e5b286508508e300e9fb51b409a93036ae4a4"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.79.0/emu198x-acorn-atom-aarch64-apple-darwin.tar.gz"
+    sha256 "c3418525229effa74007986798edb5ebc089ba336652b1872f5abf8dda4c9415"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.78.0/emu198x-acorn-atom-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9a860a9ca6b47fa2781a73703d1aa21cd4328dfc2b256ca4191ec3dc6b058202"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.79.0/emu198x-acorn-atom-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "031a511b1c2245e06aa17519c2102d5f27940f73c43bda369903898ad7e92852"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.78.0/emu198x-acorn-atom-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6502331a87d9d576390ef826d896e9222e799586c1f0ccbf87d6881cc6a071fd"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.79.0/emu198x-acorn-atom-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "08d673ccbd9081efea4842be8665f6995281d24221bc54d19152d4d2f55127b6"
     end
   end
   license "GPL-2.0-or-later"
