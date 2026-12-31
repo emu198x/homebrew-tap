@@ -1,19 +1,19 @@
 class Emu198xSinclairZx80 < Formula
   desc "Sinclair ZX80 headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.77.1"
+  version "0.77.2"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.77.1/emu198x-sinclair-zx80-aarch64-apple-darwin.tar.gz"
-    sha256 "3fa3585837b2a45665c73cd0567415afd548081fb86203fc3159763eda545b94"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.77.2/emu198x-sinclair-zx80-aarch64-apple-darwin.tar.gz"
+    sha256 "44128a03cf5a3603e73e173f4d925d33245c113f39965a7013b2931e5b8a5013"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.77.1/emu198x-sinclair-zx80-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "36ca768a4f1364b03d7c4beabd77c839a56476ef2fa61d30398dc0fb764c7cb1"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.77.2/emu198x-sinclair-zx80-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4a21369c7ec65c9d5f08ce8c566cee8900522bcc05672fadc39cb8a5dac8984a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.77.1/emu198x-sinclair-zx80-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a865bf7105b0921f5731eca9d09fda90788cc56ab8d21bbba54ab7b07b61a604"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.77.2/emu198x-sinclair-zx80-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "babf35ed4a97049ba4d7b037580db8e9285b073f6519ad1dbb42156707a76931"
     end
   end
   license "GPL-2.0-or-later"
