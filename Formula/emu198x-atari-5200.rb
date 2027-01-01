@@ -1,19 +1,19 @@
 class Emu198xAtari5200 < Formula
   desc "Atari 5200 SuperSystem headless runner with shell-backed script + MCP parity — 6502 + ANTIC + GTIA + POKEY"
   homepage "https://emu198x.github.io/"
-  version "0.82.0"
+  version "0.83.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.82.0/emu198x-atari-5200-aarch64-apple-darwin.tar.gz"
-    sha256 "e2693a8946d3dbc5c4f8f81f92ff48d1a63de04cb4abe8a38f4d4664bfc71ac3"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.83.0/emu198x-atari-5200-aarch64-apple-darwin.tar.gz"
+    sha256 "c57f2bc3307d34b68852b420306ea48ea46dd1d7a11249729f7d5fc0f3339e81"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.82.0/emu198x-atari-5200-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7ce81ce02b0e0b0aba1405fdef32a5eee78849ead37802f41ca6c2a7de41ca3e"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.83.0/emu198x-atari-5200-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f3958c6d6063f8986682b72671566914a4276ad5984721323195380a7539427c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.82.0/emu198x-atari-5200-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5a18e23f3c6209cbfe0a4b655a132d2f3147ccc3f10c6aaec4d6d024378221ba"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.83.0/emu198x-atari-5200-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cecca2f5ca19743e2f817e3d7e701178771661086e17b1818843127f169b225e"
     end
   end
   license "GPL-2.0-or-later"
