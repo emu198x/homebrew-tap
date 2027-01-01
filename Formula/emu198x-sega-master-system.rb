@@ -1,19 +1,19 @@
 class Emu198xSegaMasterSystem < Formula
   desc "Sega Master System headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.82.0"
+  version "0.83.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.82.0/emu198x-sega-master-system-aarch64-apple-darwin.tar.gz"
-    sha256 "0c9ad6ab6f5dde684de66643995e4c6092d76b02d976478ead187a3f71949550"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.83.0/emu198x-sega-master-system-aarch64-apple-darwin.tar.gz"
+    sha256 "863f7cfa667806cdff1032fd86b987329ff1e894e90314768766ca6d4b5851e7"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.82.0/emu198x-sega-master-system-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "499daf6444fd1f35996893eb9657159f2d8a5b6b07c723f840a6469000322f25"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.83.0/emu198x-sega-master-system-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "24977f1a44413cbce393b216df4085efb3e96b6ae36e034f8a8acd298227d855"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.82.0/emu198x-sega-master-system-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9c2112da0c36808aaead2d0a89df599900797fad3b9c49cdc8ff4a5027d9c108"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.83.0/emu198x-sega-master-system-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "578cc07bddc6bee99411a1500a04ba99f2f5abab02e88556ea0da5a2ed700ae1"
     end
   end
   license "GPL-2.0-or-later"
