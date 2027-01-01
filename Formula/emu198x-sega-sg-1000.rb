@@ -1,19 +1,19 @@
 class Emu198xSegaSg1000 < Formula
   desc "Sega SG-1000 emulator with native UI, script and MCP surfaces — Z80 + TMS9918A + SN76489A"
   homepage "https://emu198x.github.io/"
-  version "0.85.0"
+  version "0.86.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.85.0/emu198x-sega-sg-1000-aarch64-apple-darwin.tar.gz"
-    sha256 "6d16ebfa3070734f70730e6454667100ae50465f3bc9c8adc5b5af736adc0782"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.86.0/emu198x-sega-sg-1000-aarch64-apple-darwin.tar.gz"
+    sha256 "f6b691f6358aca2b00cfdefe11c4f500f593ac477e17ee0b79ebd1b39dbbcdcb"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.85.0/emu198x-sega-sg-1000-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "679b40a21e15ab5b1dbc440e4abe5a25676bb7c6a132b1886c47c51b27ce26b5"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.86.0/emu198x-sega-sg-1000-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "76e46161799b4e099ac7a9ef766394e26e28ca8b4f2ce50911e4cefbd99421a6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.85.0/emu198x-sega-sg-1000-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3c498f0732fb4dc03db914255192373f14398983668ab7771a130cc8c47a3348"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.86.0/emu198x-sega-sg-1000-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3f74752e1eed9e3e616a4cc4f2d0a492b661b58cdf711a86910269fa8a1e013a"
     end
   end
   license "GPL-2.0-or-later"
