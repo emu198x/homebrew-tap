@@ -1,19 +1,19 @@
 class Emu198xAtari2600 < Formula
   desc "Atari 2600 (VCS) headless runner with shell-backed script + MCP parity — 6507 + TIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.82.0"
+  version "0.83.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.82.0/emu198x-atari-2600-aarch64-apple-darwin.tar.gz"
-    sha256 "b8a69db1a63911a324b6009e2a4b1ca679fcfddfb6e6dfdd773ac99a3f6e64ac"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.83.0/emu198x-atari-2600-aarch64-apple-darwin.tar.gz"
+    sha256 "b61952600aec4686a3561caabbf303c155658e8106da4d2aca51275fc61a8c61"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.82.0/emu198x-atari-2600-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "aefe98108e1c8de8f96c39203602c22a6b295181b55f85204524948f8e0f8d1d"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.83.0/emu198x-atari-2600-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b3323f6d8f79dfe6d24d666261d289a8af2296e494887bea731f9ea409906cbf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.82.0/emu198x-atari-2600-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0f343254530cb4a0995efc9a6ab377ab8575c265990ba085ecde73aa4d6526c1"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.83.0/emu198x-atari-2600-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7af20d6953cc6e17c670d9c1a51bddb626e41cf18e448167a1c1f2439f554dea"
     end
   end
   license "GPL-2.0-or-later"
