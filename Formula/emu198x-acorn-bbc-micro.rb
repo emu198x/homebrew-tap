@@ -1,19 +1,19 @@
 class Emu198xAcornBbcMicro < Formula
   desc "BBC Micro Model B headless runner with shell-backed script + MCP parity — 6502 + 6845 + Video ULA + 2x VIA + SN76489"
   homepage "https://emu198x.github.io/"
-  version "0.92.0"
+  version "0.93.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.92.0/emu198x-acorn-bbc-micro-aarch64-apple-darwin.tar.gz"
-    sha256 "adc850e9c52c990f501b8da3db5bce9cbe51544acd02c79598a9dfbcbefb5c12"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.93.0/emu198x-acorn-bbc-micro-aarch64-apple-darwin.tar.gz"
+    sha256 "de17d377ddfc6ebb49d79a66d07d030e32a759664ce9c2819ed8e0f47462748e"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.92.0/emu198x-acorn-bbc-micro-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c92491b17a48b55549de0812c9b67c824ff0296cd455a24d11a0cbb12e3b4511"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.93.0/emu198x-acorn-bbc-micro-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f9366f1602a560beb050b772dd1145e13fca2310e075399ff09549eab30fcb8c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.92.0/emu198x-acorn-bbc-micro-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ee7ca7ebd6f4443d6c6b56615a21fc8f7952c9839a86e94b91bf603e2921e31a"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.93.0/emu198x-acorn-bbc-micro-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d4d846a729522d0127dd0789c7c3d7ec13205b1fd009aeac834af0eb63737954"
     end
   end
   license "GPL-2.0-or-later"
