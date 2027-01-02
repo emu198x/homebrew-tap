@@ -1,19 +1,19 @@
 class Emu198xTatungEinstein < Formula
   desc "Tatung Einstein TC-01 headless runner with shell-backed script + MCP parity — Z80 + TMS9929A + AY-3-8910"
   homepage "https://emu198x.github.io/"
-  version "0.87.0"
+  version "0.88.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.87.0/emu198x-tatung-einstein-aarch64-apple-darwin.tar.gz"
-    sha256 "3c381621033e96b4a45e41ddfcbc195bdff2b0dfe896f6e7faa3f97cba834747"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-tatung-einstein-aarch64-apple-darwin.tar.gz"
+    sha256 "ea024f74ac2bd71b840601733f5381c9a089dde0c94b4f8eaf8d7ac1c6ad7255"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.87.0/emu198x-tatung-einstein-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6ef656bc9dc056dc200bc3ba89c45c3cc24067c757695a0f562ea389f2682d10"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-tatung-einstein-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e07e47f3316e61fc20ce7bcc384dfba0cfdcb7408df2efed14eb222fe2b349a0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.87.0/emu198x-tatung-einstein-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3b913b96fad95e4322a088656ef2d6d58b4efcbdb93b196859e1fa8e33088d46"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-tatung-einstein-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d0bd99638db3f605fbf23639e8f8cb5e4dcfa3c551f2d27d9dc2acfbde74761d"
     end
   end
   license "GPL-2.0-or-later"
