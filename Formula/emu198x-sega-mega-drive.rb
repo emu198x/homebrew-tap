@@ -1,19 +1,19 @@
 class Emu198xSegaMegaDrive < Formula
   desc "Sega Mega Drive / Genesis headless runner with shell-backed script + MCP parity"
   homepage "https://emu198x.github.io/"
-  version "0.88.0"
+  version "0.89.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-sega-mega-drive-aarch64-apple-darwin.tar.gz"
-    sha256 "1bcf494eb86fd319e179649e23804b76ba1735859da889cf7d7785c149df53c3"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.89.0/emu198x-sega-mega-drive-aarch64-apple-darwin.tar.gz"
+    sha256 "0a6694c408a3029f82c97ba015dbed18f73aeec002e5afd980d59e9c8e78ae8c"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-sega-mega-drive-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ad63368140f2ffbdf8c77aaa7178d3e3b15e265426d7e7aa6525bfe47d757dde"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.89.0/emu198x-sega-mega-drive-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "47c01141912fd8d52aa0fb9cb4ed9d0dd474ada7ef689fdac2cbf574feb41481"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-sega-mega-drive-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a9961937f6744328b0c4c767e043f86e6c20ac4d82ea51b88eceacc9986204bb"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.89.0/emu198x-sega-mega-drive-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "712627ce68fb39467ec39bec2cf1934fbe3ca84ec3bd0e1084593fcbcb17ceeb"
     end
   end
   license "GPL-2.0-or-later"
