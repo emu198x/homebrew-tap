@@ -1,19 +1,19 @@
 class Emu198xAcornElectron < Formula
   desc "Acorn Electron headless runner with shell-backed script + MCP parity — 6502A + custom ULA"
   homepage "https://emu198x.github.io/"
-  version "0.87.0"
+  version "0.88.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.87.0/emu198x-acorn-electron-aarch64-apple-darwin.tar.gz"
-    sha256 "b7592c25894abf7f88a8ce60837c20e3cca9ac946da9105e9e8c45cb01bbf940"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-acorn-electron-aarch64-apple-darwin.tar.gz"
+    sha256 "03183a588a25c7c99eef81bc3e3daa3604d0887c42e035b73e3100be51a65a16"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.87.0/emu198x-acorn-electron-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a44b3653ca3af3fde9c88405bc9c3e7134fc7f8d93408bd5667162b49270c002"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-acorn-electron-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fd7e0ff5dfccf58e92ce488373f14944652ed932c5607d0696ef0eba5dfc2e9f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.87.0/emu198x-acorn-electron-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6056f052d422852b4c1af54f54862806fde69cffe586834cc1f96ceaf33e6779"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-acorn-electron-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "77fd663ae794c834ca4fc6086f6bd41e2ae9f09cfddfe2e158d6e438690e4f09"
     end
   end
   license "GPL-2.0-or-later"
