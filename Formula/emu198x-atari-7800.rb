@@ -1,19 +1,19 @@
 class Emu198xAtari7800 < Formula
   desc "Atari 7800 ProSystem headless runner with shell-backed script + MCP parity — 6502C Sally + MARIA + RIOT"
   homepage "https://emu198x.github.io/"
-  version "0.88.0"
+  version "0.89.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
-    sha256 "f59fab040a396619e4308b0da8f7dedebd3ddc97f51fd6c52ebbc0105f73e564"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.89.0/emu198x-atari-7800-aarch64-apple-darwin.tar.gz"
+    sha256 "81942e8a582fbacd09652a389d2d7c5f36a1b1ff7f4d3f68fe169234a377fb07"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d215259dc6d3a31d713de9833363d0a8945c464055d244b357128a996b729a92"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.89.0/emu198x-atari-7800-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "557d265df67a6230a7d07f9c2f5a1454ad6cd36e203516624c5aaf3dd2f21926"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "654cbba8e8154731b9d30771c739624fad07314e98f69b7556c48576d56a0790"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.89.0/emu198x-atari-7800-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d311be7a0437cf6a04c4a24d8cb668b5c496e5cfb265f8cc4019413e7abfd12a"
     end
   end
   license "GPL-2.0-or-later"
