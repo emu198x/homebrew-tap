@@ -1,19 +1,19 @@
 class Emu198xSpectravideoSvi328 < Formula
   desc "Spectravideo SVI-328 headless runner with shell-backed script + MCP parity — Z80 + TMS9918A + AY-3-8910 + 8255 PPI"
   homepage "https://emu198x.github.io/"
-  version "0.87.0"
+  version "0.88.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/emu198x/releases/download/v0.87.0/emu198x-spectravideo-svi-328-aarch64-apple-darwin.tar.gz"
-    sha256 "2ee74b78c163c1b531301797d3ba8dea124adf0a0937f0dc7b6e0fea0a25853a"
+    url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-spectravideo-svi-328-aarch64-apple-darwin.tar.gz"
+    sha256 "7408b1a28e61b33a66bae241f48e9627ec811800b768590957d9030a5d3f2fd0"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.87.0/emu198x-spectravideo-svi-328-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fc94076e0a57cc673afd00269eefe3d12d14efce1e7faca85bcb269934059b40"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-spectravideo-svi-328-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1a79a3b2a2465ce6fd09e10ab00f25f42188d7a0161cc3f77162f546d84bd496"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/emu198x/releases/download/v0.87.0/emu198x-spectravideo-svi-328-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0bc1a1f1cdb4d26622bd3bd669c25fbeb3d15c8f11c106283592ca7c15d04680"
+      url "https://github.com/emu198x/emu198x/releases/download/v0.88.0/emu198x-spectravideo-svi-328-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e8c30bdcc8e44346557c1a903df3b90b8b675459bc4dbcafa989ec7d4a70fe45"
     end
   end
   license "GPL-2.0-or-later"
