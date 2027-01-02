@@ -1,19 +1,19 @@
 class Emu198xTandyCoco < Formula
   desc "Native Tandy CoCo emulator (copied from emu198x-dragon)"
   homepage "https://emu198x.github.io/"
-  version "0.68.3"
+  version "0.68.4"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.68.3/emu198x-tandy-coco-aarch64-apple-darwin.tar.gz"
-    sha256 "4a2bf6139d006e9f3388a149c83bd0d82fa8187b5ad4c64ae7949043b53e83b7"
+    url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.68.4/emu198x-tandy-coco-aarch64-apple-darwin.tar.gz"
+    sha256 "0829e25cbae956a3a842837fa847bdbf4406a137b3978a3308d7304215ab7b88"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.68.3/emu198x-tandy-coco-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e0b7a071d33192f90846556e745a3be06d03ce2fd4bcc74fc239cd5065a41064"
+      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.68.4/emu198x-tandy-coco-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2d602926ee31ca806954c4dbaa6d1e0d64cf873f8b1d65efe2cb43aa9ca4e131"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.68.3/emu198x-tandy-coco-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2451c3d427d97b33ae70fcfdfaf10cb54a69ad517e88cbc6d631ca27412c1ec8"
+      url "https://github.com/emu198x/tandy-coco/releases/download/emu198x-tandy-coco-v0.68.4/emu198x-tandy-coco-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4a4ac4f2ff86c2b5c13af7651a55cfe59561b075a4109ba1571d56cb4c42260d"
     end
   end
   license "GPL-2.0-or-later"
